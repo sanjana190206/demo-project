@@ -1,0 +1,4 @@
+snap/
+target/
+build/
+*.log
