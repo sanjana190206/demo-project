@@ -1,0 +1,7 @@
+public classes pom
+{
+public void main(strings[] args)
+{
+system.out.println("hello maven")
+}}
+

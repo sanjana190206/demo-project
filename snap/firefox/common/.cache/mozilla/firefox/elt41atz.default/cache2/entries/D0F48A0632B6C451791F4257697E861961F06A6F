@@ -1,0 +1,3104 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; object-src 'none'; script-src resource: chrome:; connect-src https:; img-src https: data: blob: chrome:; style-src 'unsafe-inline';">
+    <meta name="color-scheme" content="light dark">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-l10n-id="newtab-page-title"></title>
+    <link rel="icon" type="image/png" href="chrome://branding/content/icon32.png"/>
+    <link rel="localization" href="branding/brand.ftl" />
+    <link rel="localization" href="toolkit/branding/brandings.ftl" />
+    <link rel="localization" href="browser/newtab/newtab.ftl" />
+    <link rel="localization" href="toolkit/global/mozMessageBar.ftl" />
+    <link rel="stylesheet" href="chrome://global/skin/design-system/tokens-brand.css">
+    <link rel="stylesheet" href="chrome://newtab/content/css/activity-stream.css" />
+  </head>
+  <!-- Cached: Wed, 10 Jun 2026 06:27:07 GMT -->
+  <body class="activity-stream">
+    <div id="header-asrouter-container" role="presentation"></div>
+    <div id="root">
+      <link rel="preload" as="image" href="chrome://newtab/content/data/content/assets/lists-empty-state-comet.svg"/><div class="nova-outer-wrapper"><div class="container nova-enabled"><aside class="sidebar-inline-start"><h1 class="logo-and-wordmark-wrapper"><div class="logo-and-wordmark" role="img" data-l10n-id="newtab-logo-and-wordmark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="logo-variation-small spin-smooth" aria-hidden="true"><defs><clipPath id="spin-smooth-clip"><rect x="0" y="0" width="200" height="200"></rect></clipPath></defs><g clip-path="url(#spin-smooth-clip)"><g><image width="1200" height="2000" x="0" y="0" href="chrome://newtab/content/data/content/assets/spin-smooth.webp"></image><animateTransform attributeName="transform" type="translate" calcMode="discrete" dur="6.67s" begin="indefinite" values="0 0;-200 0;-400 0;-600 0;-800 0;-1000 0;0 -200;-200 -200;-400 -200;-600 -200;-800 -200;-1000 -200;0 -400;-200 -400;-400 -400;-600 -400;-800 -400;-1000 -400;0 -600;-200 -600;-400 -600;-600 -600;-800 -600;-1000 -600;0 -800;-200 -800;-400 -800;-600 -800;-800 -800;-1000 -800;0 -1000;-200 -1000;-400 -1000;-600 -1000;-800 -1000;-1000 -1000;0 -1200;-200 -1200;-400 -1200;-600 -1200;-800 -1200;-1000 -1200;0 -1400;-200 -1400;-400 -1400;-600 -1400;-800 -1400;-1000 -1400;0 -1600;-200 -1600;-400 -1600;-600 -1600;-800 -1600;-1000 -1600;0 -1800;-200 -1800;-400 -1800;-600 -1800;-800 -1800;-1000 -1800"></animateTransform></g></g></svg><div class="wordmark"></div></div></h1></aside><aside class="sidebar-inline-end"><article class="weather-widget col-4 small-widget weather-error-state"><div class="widget-title-bar"><div class="widget-title"><h3></h3></div><div class="weather-context-menu-wrapper"><moz-button class="weather-context-menu-button" data-l10n-id="newtab-menu-section-tooltip" iconSrc="chrome://global/skin/icons/more.svg" menuId="weather-widget-context-menu" type="ghost" size="small"></moz-button><panel-list id="weather-widget-context-menu"><panel-item data-l10n-id="newtab-weather-menu-change-temperature-units-fahrenheit"></panel-item><panel-item data-l10n-id="newtab-weather-menu-change-location"></panel-item><panel-item submenu="weather-size-submenu"><span data-l10n-id="newtab-widget-menu-change-size"></span><panel-list slot="submenu" id="weather-size-submenu"><panel-item type="checkbox" checked="" data-size="small" data-l10n-id="newtab-widget-size-small"></panel-item><panel-item type="checkbox" data-size="medium" data-l10n-id="newtab-widget-size-medium"></panel-item><panel-item type="checkbox" data-size="large" data-l10n-id="newtab-widget-size-large"></panel-item></panel-list></panel-item><panel-item data-l10n-id="newtab-widget-menu-hide"></panel-item><panel-item data-l10n-id="newtab-weather-menu-learn-more"></panel-item></panel-list></div></div><div class="weather-error"><span class="icon icon-info-warning"></span> <p data-l10n-id="newtab-weather-error-not-available"></p></div><div class="weather-container"></div></article></aside><main class="content"><div class="sticky-search-sentinel" aria-hidden="true"></div><div class="search-wrapper"><div class="search-inner-wrapper"></div></div><section class="top-sites" data-section-id="topsites"><div class="top-sites-list-wrapper"><ul role="group" aria-label="Shortcuts" class="top-sites-list" style="--top-sites-max-per-row:8"><li class="top-site-outer add-button nova-hide-for-xs"><div class="top-site-inner"><a class="top-site-button" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="" data-l10n-id="newtab-topsites-add-shortcut-title" data-l10n-args="{&quot;title&quot;:&quot;&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper"><div class=""></div></div></div><div class="title"><span class="title-label" dir="auto" data-l10n-id="newtab-topsites-add-shortcut-label"></span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div class="topsite-impression-observer"></div></div></li></ul></div><div class="edit-topsites-wrapper"></div></section><dialog class="report-content-form" id="dialog-report"><form action=""><moz-radio-group name="report" id="report-group" data-l10n-id="newtab-report-content-why-reporting-this" class="report-content-options" headingLevel="3"><moz-radio data-l10n-id="newtab-report-content-wrong-category" value="wrong_category"></moz-radio><moz-radio data-l10n-id="newtab-report-content-outdated" value="outdated"></moz-radio><moz-radio data-l10n-id="newtab-report-content-inappropriate-offensive" value="inappropriate_or_offensive"></moz-radio><moz-radio data-l10n-id="newtab-report-content-spam-misleading" value="spam_or_misleading"></moz-radio><moz-radio data-l10n-id="newtab-report-content-requires-payment-subscription" value="requires_payment_or_subscription"><a slot="support-link" is="moz-support-link" support-page="recommendations-firefox-new-tab#w_what-is-a-paywall" data-l10n-id="newtab-report-content-requires-payment-subscription-learn-more" rel="noreferrer" target="_blank"></a></moz-radio></moz-radio-group><moz-button-group><moz-button data-l10n-id="newtab-report-cancel" class="cancel-report-btn"></moz-button><moz-button type="primary" data-l10n-id="newtab-report-submit" class="submit-report-btn"></moz-button></moz-button-group></form></dialog><div class="discovery-stream ds-layout ds-layout-topsites"><div class="ds-column ds-column-12"><div class="ds-column-grid"><div></div></div></div><style data-styles="[[null]]"></style></div><div class="discovery-stream ds-layout ds-layout-widgets"><div class="ds-column ds-column-12"><div class="ds-column-grid"><div><div class="widgets-wrapper"><div class="widgets-section-container" data-overflow-1=""><div class="widgets-title-container"><div class="widgets-title-container-text"><div class="widgets-title-heading"><h1 data-l10n-id="newtab-widget-section-title"></h1><button id="toggle-widgets-size-button" type="button" class="widgets-expand-button is-maximized" data-l10n-id="newtab-widget-section-minimize"></button></div></div><div class="widgets-title-actions"><div class="widgets-header-context-menu"><moz-button class="widgets-header-context-menu-button" data-l10n-id="newtab-widget-section-menu-button" iconSrc="chrome://global/skin/icons/more.svg" menuId="widgets-header-context-panel" type="ghost" size="default"></moz-button><panel-list id="widgets-header-context-panel"><panel-item data-l10n-id="newtab-widget-section-menu-hide-all"></panel-item><panel-item data-l10n-id="newtab-widget-section-menu-manage"></panel-item><panel-item data-l10n-id="newtab-widget-section-menu-learn-more"></panel-item></panel-list></div></div></div><div id="widgets-container" class="widgets-container is-maximized" data-row-collapsed=""><div data-widget-id="sportsWidget" draggable="true" class="widget-wrapper col-4 medium-widget widget-draggable"><article class="sports widget col-4 medium-widget sports-intro"><video class="sports-intro-video" muted="" playsInline="" preload="auto" aria-hidden="true" tabindex="-1" poster="chrome://newtab/content/data/content/assets/worldcup-medium.png" src="chrome://newtab/content/data/content/assets/worldcup-medium.webm"></video><div class="sports-title-wrapper"><div></div><div class="sports-intro-wrapper"><h2 class="sports-intro-title" data-l10n-id="newtab-sports-widget-keep-tabs"></h2></div><div class="sports-context-menu-wrapper"><moz-button class="sports-context-menu-button" iconSrc="chrome://global/skin/icons/more.svg" menuId="sports-context-menu" type="ghost"></moz-button><panel-list id="sports-context-menu"><panel-item data-l10n-id="newtab-sports-widget-menu-follow-teams"></panel-item><panel-item data-l10n-id="newtab-sports-widget-menu-view-schedule"></panel-item><panel-item data-l10n-id="newtab-sports-widget-menu-view-upcoming"></panel-item><panel-item data-l10n-id="newtab-sports-widget-menu-view-results" disabled=""></panel-item><panel-item submenu="sportsWidget-move-submenu"><span data-l10n-id="newtab-widget-menu-move"></span><panel-list slot="submenu" id="sportsWidget-move-submenu"><panel-item data-l10n-id="newtab-widget-menu-move-left" data-move-dir="left" disabled=""></panel-item><panel-item data-l10n-id="newtab-widget-menu-move-right" data-move-dir="right"></panel-item></panel-list></panel-item><panel-item data-l10n-id="newtab-widget-menu-hide"></panel-item><panel-item data-l10n-id="newtab-sports-widget-menu-learn-more"></panel-item></panel-list></div></div><div class="sports-body"><div class="sports-buttons-wrapper"><moz-button type="primary" size="small" data-l10n-id="newtab-sports-widget-view-matches" class="sports-view-matches"></moz-button><moz-button type="secondary" size="small" data-l10n-id="newtab-sports-widget-follow-teams" class="sports-follow-teams-btn"></moz-button></div></div></article></div><div data-widget-id="clocks" draggable="true" class="widget-wrapper col-4 medium-widget widget-draggable"><article class="clocks-widget col-4 medium-widget has-no-labels" data-clock-count="4"><div class="widget-toolbar"><moz-button class="clocks-context-menu-button" data-l10n-id="newtab-clock-widget-menu-button" iconSrc="chrome://global/skin/icons/more.svg" menuId="clocks-widget-context-menu" type="icon ghost" size="small"></moz-button><panel-list id="clocks-widget-context-menu"><panel-item submenu="clocks-size-submenu"><span data-l10n-id="newtab-widget-menu-change-size"></span><panel-list slot="submenu" id="clocks-size-submenu"><panel-item type="checkbox" data-size="small" data-l10n-id="newtab-widget-size-small"></panel-item><panel-item type="checkbox" checked="" data-size="medium" data-l10n-id="newtab-widget-size-medium"></panel-item><panel-item type="checkbox" data-size="large" data-l10n-id="newtab-widget-size-large"></panel-item></panel-list></panel-item><panel-item submenu="clocks-move-submenu"><span data-l10n-id="newtab-widget-menu-move"></span><panel-list slot="submenu" id="clocks-move-submenu"><panel-item data-l10n-id="newtab-widget-menu-move-left" data-move-dir="left"></panel-item><panel-item data-l10n-id="newtab-widget-menu-move-right" data-move-dir="right"></panel-item></panel-list></panel-item><panel-item data-l10n-id="newtab-clock-widget-menu-edit"></panel-item><panel-item data-l10n-id="newtab-clock-widget-menu-switch-to-24h"></panel-item><panel-item data-l10n-id="newtab-clock-widget-menu-hide"></panel-item><panel-item data-l10n-id="newtab-clock-widget-menu-learn-more"></panel-item></panel-list></div><ul class="clocks-list"><li class="clocks-row has-inline-actions hides-time-on-inline-actions" data-timezone="Asia/Kolkata" aria-label="Kolkata, GMT+5:30" tabindex="0"><div class="clocks-meta" aria-hidden="true"><div class="clocks-label"><span class="clocks-city">CCU</span><span class="clocks-timezone">GMT+5:30</span></div></div><time class="clocks-time" aria-hidden="true"></time><div class="clocks-row-actions"><moz-button class="clocks-row-action-button clocks-row-edit-button" type="icon ghost" size="small" iconSrc="chrome://global/skin/icons/edit-outline.svg" data-l10n-id="newtab-clock-widget-button-edit-clock"></moz-button><moz-button class="clocks-row-action-button clocks-row-remove-button" type="icon ghost" size="small" iconSrc="chrome://global/skin/icons/delete.svg" data-l10n-id="newtab-clock-widget-button-remove-clock"></moz-button></div></li><li class="clocks-row has-inline-actions hides-time-on-inline-actions" data-timezone="Europe/Berlin" aria-label="Berlin, GMT+2" tabindex="0"><div class="clocks-meta" aria-hidden="true"><div class="clocks-label"><span class="clocks-city">BER</span><span class="clocks-timezone">GMT+2</span></div></div><time class="clocks-time" aria-hidden="true"></time><div class="clocks-row-actions"><moz-button class="clocks-row-action-button clocks-row-edit-button" type="icon ghost" size="small" iconSrc="chrome://global/skin/icons/edit-outline.svg" data-l10n-id="newtab-clock-widget-button-edit-clock"></moz-button><moz-button class="clocks-row-action-button clocks-row-remove-button" type="icon ghost" size="small" iconSrc="chrome://global/skin/icons/delete.svg" data-l10n-id="newtab-clock-widget-button-remove-clock"></moz-button></div></li><li class="clocks-row has-inline-actions hides-time-on-inline-actions" data-timezone="Australia/Sydney" aria-label="Sydney, GMT+10" tabindex="0"><div class="clocks-meta" aria-hidden="true"><div class="clocks-label"><span class="clocks-city">SYD</span><span class="clocks-timezone">GMT+10</span></div></div><time class="clocks-time" aria-hidden="true"></time><div class="clocks-row-actions"><moz-button class="clocks-row-action-button clocks-row-edit-button" type="icon ghost" size="small" iconSrc="chrome://global/skin/icons/edit-outline.svg" data-l10n-id="newtab-clock-widget-button-edit-clock"></moz-button><moz-button class="clocks-row-action-button clocks-row-remove-button" type="icon ghost" size="small" iconSrc="chrome://global/skin/icons/delete.svg" data-l10n-id="newtab-clock-widget-button-remove-clock"></moz-button></div></li><li class="clocks-row has-inline-actions hides-time-on-inline-actions" data-timezone="America/New_York" aria-label="New York, EDT" tabindex="0"><div class="clocks-meta" aria-hidden="true"><div class="clocks-label"><span class="clocks-city">NYC</span><span class="clocks-timezone">EDT</span></div></div><time class="clocks-time" aria-hidden="true"></time><div class="clocks-row-actions"><moz-button class="clocks-row-action-button clocks-row-edit-button" type="icon ghost" size="small" iconSrc="chrome://global/skin/icons/edit-outline.svg" data-l10n-id="newtab-clock-widget-button-edit-clock"></moz-button><moz-button class="clocks-row-action-button clocks-row-remove-button" type="icon ghost" size="small" iconSrc="chrome://global/skin/icons/delete.svg" data-l10n-id="newtab-clock-widget-button-remove-clock"></moz-button></div></li></ul></article></div><div data-widget-id="focusTimer" data-hidden-1="" draggable="true" class="widget-wrapper col-4 medium-widget widget-draggable"><article class="focus-timer widget col-4 medium-widget  is-maximized"><div class="newtab-widget-timer-notification-title-wrapper"><h2 data-l10n-id="newtab-widget-timer-notification-title"></h2><div class="focus-timer-context-menu-wrapper"><moz-button class="focus-timer-context-menu-button" iconSrc="chrome://global/skin/icons/more.svg" menuId="focus-timer-context-menu" type="ghost"></moz-button><panel-list id="focus-timer-context-menu"><panel-item data-l10n-id="newtab-widget-timer-menu-notifications-on"></panel-item><panel-item data-l10n-id="newtab-widget-timer-menu-hide"></panel-item><panel-item submenu="focus-timer-size-submenu"><span data-l10n-id="newtab-widget-menu-change-size"></span><panel-list slot="submenu" id="focus-timer-size-submenu"><panel-item type="checkbox" data-size="small" data-l10n-id="newtab-widget-size-small" disabled=""></panel-item><panel-item type="checkbox" checked="" data-size="medium" data-l10n-id="newtab-widget-size-medium"></panel-item><panel-item type="checkbox" data-size="large" data-l10n-id="newtab-widget-size-large"></panel-item></panel-list></panel-item><panel-item submenu="focusTimer-move-submenu"><span data-l10n-id="newtab-widget-menu-move"></span><panel-list slot="submenu" id="focusTimer-move-submenu"><panel-item data-l10n-id="newtab-widget-menu-move-left" data-move-dir="left"></panel-item><panel-item data-l10n-id="newtab-widget-menu-move-right" data-move-dir="right"></panel-item></panel-list></panel-item><hr/><panel-item data-l10n-id="newtab-widget-timer-menu-learn-more"></panel-item></panel-list></div></div><div role="progress" class="progress-circle-wrapper"><div class="progress-circle-background"></div><div class="progress-circle focus-visible"></div><div class="progress-circle break-hidden"></div><div class="progress-circle-complete"></div><moz-button class="focus-timer-play-button" type="icon ghost" iconsrc="chrome://global/skin/media/play-fill.svg" data-l10n-id="newtab-widget-timer-start-aria" data-l10n-args="{&quot;minutes&quot;:25}"></moz-button></div><div class="focus-timer-body"><div class="focus-timer-time-slot"><div class="focus-timer-time-row"><moz-button class="focus-timer-minute-decrement" type="icon ghost" iconsrc="chrome://global/skin/icons/minus.svg" data-l10n-id="newtab-widget-timer-decrease-min" aria-controls="focus-timer-spinbutton" tabindex="-1"></moz-button><span id="focus-timer-spinbutton" class="focus-timer-spinbutton" role="spinbutton" aria-valuemin="1" aria-valuemax="99" aria-valuenow="25" data-l10n-id="newtab-widget-timer-spinbutton-name" data-l10n-args="{&quot;minutes&quot;:25}" contentEditable="true" tabindex="0">00:00</span><moz-button class="focus-timer-minute-increment" type="icon ghost" iconsrc="chrome://global/skin/icons/plus.svg" data-l10n-id="newtab-widget-timer-increase-min" aria-controls="focus-timer-spinbutton" tabindex="-1"></moz-button></div></div><div class="focus-timer-bottom-slot"><div class="focus-timer-mode-group" role="radiogroup" data-l10n-id="newtab-widget-timer-mode-group"><moz-button role="radio" aria-checked="true" tabindex="0" type="default" data-l10n-id="newtab-widget-timer-mode-focus"></moz-button><moz-button role="radio" aria-checked="false" tabindex="-1" type="ghost" data-l10n-id="newtab-widget-timer-mode-break"></moz-button></div></div></div></article></div><div data-widget-id="lists" data-hidden-1="" draggable="true" class="widget-wrapper col-4 medium-widget widget-draggable"><article class="lists widget col-4 medium-widget compact-widget is-maximized is-empty"><div class="lists-header"><span class="lists-title" data-l10n-id="newtab-widget-lists-name-default"></span><moz-button class="lists-panel-button" data-l10n-id="newtab-menu-section-tooltip" iconSrc="chrome://global/skin/icons/more.svg" menuId="lists-panel" type="ghost"></moz-button><panel-list id="lists-panel"><panel-item data-l10n-id="newtab-widget-lists-menu-edit"></panel-item><panel-item data-l10n-id="newtab-widget-lists-menu-create" class="create-list"></panel-item><panel-item data-l10n-id="newtab-widget-lists-menu-delete"></panel-item><hr/><panel-item data-l10n-id="newtab-widget-lists-menu-copy"></panel-item><panel-item submenu="lists-size-submenu"><span data-l10n-id="newtab-widget-menu-change-size"></span><panel-list slot="submenu" id="lists-size-submenu"><panel-item type="checkbox" checked="" data-size="medium" data-l10n-id="newtab-widget-size-medium"></panel-item><panel-item type="checkbox" data-size="large" data-l10n-id="newtab-widget-size-large"></panel-item></panel-list></panel-item><panel-item submenu="lists-move-submenu"><span data-l10n-id="newtab-widget-menu-move"></span><panel-list slot="submenu" id="lists-move-submenu"><panel-item data-l10n-id="newtab-widget-menu-move-left" data-move-dir="left"></panel-item><panel-item data-l10n-id="newtab-widget-menu-move-right" data-move-dir="right" disabled=""></panel-item></panel-list></panel-item><panel-item data-l10n-id="newtab-widget-menu-hide"></panel-item><panel-item class="learn-more" data-l10n-id="newtab-widget-lists-menu-learn-more"></panel-item></panel-list></div><div class="lists-add-action"><button class="lists-add-button" type="button"><span class="icon icon-add"></span><span class="button-label" data-l10n-id="newtab-widget-lists-button-add-item"></span></button><div class="add-task-container"><span class="icon icon-add "></span><input data-l10n-id="newtab-widget-lists-input-add-an-item2" data-l10n-attrs="placeholder,aria-label" class="add-task-input" type="text" maxLength="100" value=""/></div></div><div class="task-list-wrapper"><div class="empty-list"><img alt="" class="empty-list-illustration" height="66" src="chrome://newtab/content/data/content/assets/lists-empty-state-comet.svg" width="75"/></div></div></article></div></div><moz-button class="widgets-row-toggle" type="default" aria-controls="widgets-container" data-l10n-id="newtab-widget-section-show-more"></moz-button></div></div></div></div></div><style data-styles="[[null]]"></style></div><section class="
+          
+          ds-layout
+          " data-section-id="topstories"><div><div class="discovery-stream ds-layout "><div class="ds-column ds-column-12"><div class="ds-column-grid"><div><div class="ds-card-grid-container"><h2 class="ds-header" data-l10n-id="newtab-section-header-stories"></h2><div class="ds-card-grid     "><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.newslaundry.com/2026/06/08/peddi-wants-the-politics-of-tamil-anti-caste-cinema-but-without-its-progressive-vision?utm_source=firefox-newtab-en-intl" title="Peddi Wants the Politics of Tamil Anti-Caste Cinema, but Without Its Progressive Vision" class="ds-card-link" data-is-sponsored-link="false" tabindex="0"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Peddi Wants the Politics of Tamil Anti-Caste Cinema, but Without Its Progressive Vision</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Newslaundry</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Peddi Wants the Politics of Tamil Anti-Caste Cinema, but Without Its Progressive Vision&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.livemint.com/money/personal-finance/dearness-allowance-how-da-treated-under-income-tax-slabs-credit-salary-report-itr-filing-government-employees-explained-11780993716310.html?utm_source=firefox-newtab-en-intl" title="Dearness Allowance: How DA Is Treated Under Income Tax, Explained" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Dearness Allowance: How DA Is Treated Under Income Tax, Explained</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Mint</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Dearness Allowance: How DA Is Treated Under Income Tax, Explained&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.forbes.com/sites/williamarruda/2026/06/09/career-advice-thats-holding-you-back-11-career-myths-to-stop-believing/?utm_source=firefox-newtab-en-intl" title="Career Advice That’s Holding You Back: 11 Career Myths to Stop Believing" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Career Advice That’s Holding You Back: 11 Career Myths to Stop Believing</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Forbes</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Career Advice That’s Holding You Back: 11 Career Myths to Stop Believing&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.bbc.com/news/articles/ce3p3z5d63po?utm_source=firefox-newtab-en-intl" title="Top Five-a-Day Foods New Study Says Your Heart Needs" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Top Five-a-Day Foods New Study Says Your Heart Needs</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">BBC</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Top Five-a-Day Foods New Study Says Your Heart Needs&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.outlookbusiness.com/economy-and-policy/world-bank-sees-indias-growth-staying-strong-despite-global-headwinds?utm_source=firefox-newtab-en-intl" title="World Bank Sees India’s Growth Staying Strong Despite Global Headwinds" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">World Bank Sees India’s Growth Staying Strong Despite Global Headwinds</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Outlook</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;World Bank Sees India’s Growth Staying Strong Despite Global Headwinds&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.timesnownews.com/business-economy/companies/tcs-to-have-as-many-ai-agents-as-human-employees-n-chandraskaran-article-154531025?utm_source=firefox-newtab-en-intl" title="TCS to Have As Many AI Agents As Human Employees: N Chandraskaran" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">TCS to Have As Many AI Agents As Human Employees: N Chandraskaran</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Times Now</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;TCS to Have As Many AI Agents As Human Employees: N Chandraskaran&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.news18.com/movies/bollywood/25-years-of-lagaan-why-aamir-khans-oscar-nominated-epic-is-still-considered-a-bollywood-masterpiece-ws-l-10139473.html?utm_source=firefox-newtab-en-intl" title="25 Years of Lagaan: Why Aamir Khan’s Oscar-Nominated Epic Is Still Considered a Bollywood Masterpiece?" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">25 Years of Lagaan: Why Aamir Khan’s Oscar-Nominated Epic Is Still Considered a Bollywood Masterpiece?</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">News18</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;25 Years of Lagaan: Why Aamir Khan’s Oscar-Nominated Epic Is Still Considered a Bollywood Masterpiece?&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.bbc.com/news/articles/cx2w4y6l9yqo?utm_source=firefox-newtab-en-intl" title="How One of India’s Most Successful Female Politicians Is Losing Her Party" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">How One of India’s Most Successful Female Politicians Is Losing Her Party</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">BBC</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;How One of India’s Most Successful Female Politicians Is Losing Her Party&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://time.com/collection/time100-sports/2026/lebron-james/?utm_source=firefox-newtab-en-intl" title="How LeBron James Redefined the Modern Athlete" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">How LeBron James Redefined the Modern Athlete</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Time</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;How LeBron James Redefined the Modern Athlete&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://telanganatoday.com/why-007-first-light-redefines-the-future-of-licensed-video-games?utm_source=firefox-newtab-en-intl" title="Why 007 First Light Redefines the Future of Licensed Video Games" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Why 007 First Light Redefines the Future of Licensed Video Games</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Telegana Today</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Why 007 First Light Redefines the Future of Licensed Video Games&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.vice.com/en/article/the-perfect-self-care-ritual-for-you-based-on-your-moon-sign/?utm_source=firefox-newtab-en-intl" title="The Perfect Self-Care Ritual for You, Based on Your Moon Sign" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The Perfect Self-Care Ritual for You, Based on Your Moon Sign</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">VICE</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The Perfect Self-Care Ritual for You, Based on Your Moon Sign&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.downtoearth.org.in/science-technology/if-ai-is-addictive-where-does-the-responsibility-lie-with-big-tech-or-its-users?utm_source=firefox-newtab-en-intl" title="If AI Is Addictive, Where Does the Responsibility Lie — With Big Tech or Its Users?" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">If AI Is Addictive, Where Does the Responsibility Lie — With Big Tech or Its Users?</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Down To Earth</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;If AI Is Addictive, Where Does the Responsibility Lie — With Big Tech or Its Users?&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.ndtv.com/business-news/ozempic-fitness-apps-and-olive-oil-inside-indias-170-billion-wellness-rush-11585408?utm_source=firefox-newtab-en-intl" title="Ozempic, Fitness Apps, Olive Oil: Inside India’s $170 Billion Wellness Rush" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Ozempic, Fitness Apps, Olive Oil: Inside India’s $170 Billion Wellness Rush</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">NDTV</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Ozempic, Fitness Apps, Olive Oil: Inside India’s $170 Billion Wellness Rush&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.axios.com/local/denver/2026/06/09/cost-of-pet-parenting-soaring-bank-of-america?utm_source=firefox-newtab-en-intl" title="The Cost of Pet Parenting Is Soaring" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The Cost of Pet Parenting Is Soaring</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Axios</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The Cost of Pet Parenting Is Soaring&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.businesstoday.in/india/story/zojila-tunnel-breakthrough-the-project-that-could-change-travel-to-ladakh-forever-535789-2026-06-09?utm_source=firefox-newtab-en-intl" title="Zojila Tunnel Breakthrough: The Project That Could Change Travel to Ladakh Forever" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Zojila Tunnel Breakthrough: The Project That Could Change Travel to Ladakh Forever</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Business Today</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Zojila Tunnel Breakthrough: The Project That Could Change Travel to Ladakh Forever&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://fortune.com/2026/06/09/22-million-teens-making-pocket-money-video-games-online-reselling-in-game-platforms-roblox/?utm_source=firefox-newtab-en-intl" title="Around 22 Million Teenagers Are Making Their Pocket Money on Video Games, Online Reselling, and in-Game Platforms Like Roblox" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Around 22 Million Teenagers Are Making Their Pocket Money on Video Games, Online Reselling, and in-Game Platforms Like Roblox</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Fortune</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Around 22 Million Teenagers Are Making Their Pocket Money on Video Games, Online Reselling, and in-Game Platforms Like Roblox&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.reuters.com/graphics/SOCCER-WORLDCUP/GRASS/lbvgyqdnxvq/?utm_source=firefox-newtab-en-intl" title="FIFA World Cup 2026: The Science Behind Perfect Football Pitches" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">FIFA World Cup 2026: The Science Behind Perfect Football Pitches</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Reuters</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;FIFA World Cup 2026: The Science Behind Perfect Football Pitches&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://scroll.in/video/1093377/how-heat-affects-you-depends-on-your-pincode?utm_source=firefox-newtab-en-intl" title="How Heat Affects You Depends on Your Pincode" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">How Heat Affects You Depends on Your Pincode</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Scroll</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;How Heat Affects You Depends on Your Pincode&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.forbes.com/sites/aytekintank/2026/06/09/how-solopreneurs-can-turn-chatgpt-into-a-business-partner/?utm_source=firefox-newtab-en-intl" title="How Solopreneurs Can Turn ChatGPT Into a Business Partner" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">How Solopreneurs Can Turn ChatGPT Into a Business Partner</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Forbes</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;How Solopreneurs Can Turn ChatGPT Into a Business Partner&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://luxe.outlookindia.com/art-design/home/why-conversation-pits-are-making-a-comeback-in-modern-interior-design?utm_source=firefox-newtab-en-intl" title="Why Conversation Pits Are Making a Comeback in Modern Interior Design" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Why Conversation Pits Are Making a Comeback in Modern Interior Design</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Outlook India</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Why Conversation Pits Are Making a Comeback in Modern Interior Design&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.indiatoday.in/lifestyle/food/story/this-indian-city-bengaluru-made-it-to-the-worlds-20-best-food-cities-list-its-not-delhi-or-lucknow-2923951-2026-06-09?utm_source=firefox-newtab-en-intl" title="This Indian City Made It to the World’s Best Food Cities List. It’s Not Delhi or Lucknow" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">This Indian City Made It to the World’s Best Food Cities List. It’s Not Delhi or Lucknow</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">India Today</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;This Indian City Made It to the World’s Best Food Cities List. It’s Not Delhi or Lucknow&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://www.businessinsider.com/sam-altman-openai-automating-everything-unfulfilling-dangerous-2026-6?utm_source=firefox-newtab-en-intl" title="Sam Altman Said Automating Everything Will Be ‘Unfulfilling’ and ‘Dangerous’" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Sam Altman Said Automating Everything Will Be ‘Unfulfilling’ and ‘Dangerous’</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Business Insider</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Sam Altman Said Automating Everything Will Be ‘Unfulfilling’ and ‘Dangerous’&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://aeon.co/essays/why-did-measuring-earths-true-shape-matter-for-science?utm_source=firefox-newtab-en-intl" title="What shape is the Earth?" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">What shape is the Earth?</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Aeon</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;What shape is the Earth?&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article><article class="ds-card sections-card-ui   ds-card-title-lines-3 ds-card-desc-lines-3   "><a href="https://time.com/article/2026/06/09/best-foods-brain-health/?utm_source=firefox-newtab-en-intl" title="The 6 Best Foods for Brain Health" class="ds-card-link" data-is-sponsored-link="false" tabindex="-1"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The 6 Best Foods for Brain Health</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Time</p></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="menu" aria-expanded="false" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The 6 Best Foods for Brain Health&quot;}" class="context-menu-button icon" tabindex="-1"></button></div></div></div></article></div></div></div><div><div class="ds-navigation ds-navigation-left-align "><ul></ul><a href="https://www.mozilla.org/privacy/firefox/#recommend-relevant-content" class="ds-navigation-privacy" data-is-sponsored-link="false"><span data-l10n-id="newtab-section-menu-privacy-notice"></span></a></div></div></div></div><style data-styles="[[null,{&quot;.ds-navigation&quot;:&quot;margin-block-start: -10px;&quot;}]]"></style></div></div></section><div class="discovery-stream ds-layout "><div class="ds-column ds-column-12"><div class="ds-column-grid"><div></div></div></div><style data-styles="[[null]]"></style></div></main></div><dialog class="confirmation-dialog" aria-labelledby="confirmation-dialog-title"><div class="modal"><section class="modal-message"></section><section class="button-group"><moz-button-group><moz-button type="ghost"></moz-button><moz-button type="destructive"></moz-button></moz-button-group></section></div></dialog><menu class="personalizeButtonWrapper nova-enabled"><span><moz-button class="open-customization-button" data-l10n-id="newtab-customize-panel-label" aria-haspopup="dialog" aria-expanded="false" iconsrc="chrome://global/skin/icons/edit-outline.svg" iconposition="end" type="default"></moz-button><dialog class="customize-menu nova-enabled" data-l10n-id="newtab-settings-dialog-label"><div class="customize-menu-content"><div class="close-button-wrapper"><moz-button id="close-button" type="icon ghost" data-l10n-id="newtab-custom-close-menu-button" iconsrc="chrome://global/skin/icons/close.svg"></moz-button></div><div class="home-section"><div class="wallpapers-section"><moz-toggle id="wallpapers-toggle" data-preference="newtabWallpapers.user.enabled" data-event-source="WALLPAPERS" data-l10n-id="newtab-wallpaper-toggle-title"></moz-toggle><div class="nova-enabled"><div class="category-header"></div><div role="grid" aria-label="Wallpaper category selection. Use arrow keys to navigate."><fieldset class="category-list"><div><button id="custom-wallpaper" class="wallpaper-input
+                      theme-custom-wallpaper
+                      " tabindex="0" aria-errormessage="customWallpaperError"></button><label for="custom-wallpaper" data-l10n-id="newtab-wallpaper-add-an-image">newtab-wallpaper-add-an-image</label></div><div><button id="firefox" style="background-image:url(https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/20260608150114--82d1fa4a-ca0f-4f97-9a35-efcefb3e368d--755165e9-cf93-46bf-aee2-e75f0b49daa9.svg);background-position:top right" class="wallpaper-input
+                      
+                      " tabindex="-1"></button><label for="firefox" data-l10n-id="newtab-wallpaper-category-title-firefox">newtab-wallpaper-category-title-firefox</label></div><div><button id="abstracts" style="background-image:url(https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/18c7861f-0c9d-48d4-a98c-fb8999e331bd.avif);background-position:center" class="wallpaper-input
+                      
+                      " tabindex="-1"></button><label for="abstracts" data-l10n-id="newtab-wallpaper-category-title-abstract">newtab-wallpaper-category-title-abstract</label></div><div><button id="celestial" style="background-image:url(https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/55b678ff-15c3-49d5-bdbc-40f8413cfb8a.avif);background-position:center" class="wallpaper-input
+                      
+                      " tabindex="-1"></button><label for="celestial" data-l10n-id="newtab-wallpaper-category-title-celestial">newtab-wallpaper-category-title-celestial</label></div><div><button id="photographs" style="background-image:url(https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/e94b1e49-c518-40d6-98e3-dffab6cc370d.avif);background-position:center" class="wallpaper-input
+                      
+                      " tabindex="-1"></button><label for="photographs" data-l10n-id="newtab-wallpaper-category-title-photographs">newtab-wallpaper-category-title-photographs</label></div><div><button id="solid-colors" style="background-color:#76C1FF" class="wallpaper-input
+                      
+                      " tabindex="-1"></button><label for="solid-colors" data-l10n-id="newtab-wallpaper-colors">newtab-wallpaper-colors</label></div></fieldset></div></div></div><div class="settings-toggles"><span class="divider" role="separator"></span><div id="shortcuts-section" class="section"><moz-toggle id="shortcuts-toggle" pressed="" data-preference="feeds.topsites" data-event-source="TOP_SITES" data-l10n-id="newtab-custom-shortcuts-nova"><div slot="nested"><div class="more-info-top-wrapper"><div class="more-information"><moz-select id="row-selector" class="selector" name="row-count" data-preference="topSitesRows" value="1" aria-labelledby="custom-shortcuts-title" data-l10n-id="newtab-custom-row-description" inputLayout="inline-end"><moz-option value="1" label="1"></moz-option><moz-option value="2" label="2"></moz-option><moz-option value="3" label="3"></moz-option><moz-option value="4" label="4"></moz-option></moz-select></div></div></div></moz-toggle></div><span class="divider" role="separator"></span><div id="widgets-section" class="section"><moz-toggle id="widgets-system-toggle" pressed="" data-preference="widgets.enabled" data-event-source="WIDGETS_SYSTEM" data-l10n-id="newtab-custom-widget-section-toggle"><div slot="nested"><div class="more-info-widgets-wrapper"><div class="more-information"><div id="widgets-management-panel" class="widgets-mgmt-panel-container"><moz-box-button data-l10n-id="newtab-widget-manage-widget-button"></moz-box-button></div></div></div></div></moz-toggle></div><span class="divider" role="separator"></span><div id="pocket-section" class="section"><moz-toggle id="pocket-toggle" pressed="" data-preference="feeds.section.topstories" data-event-source="TOP_STORIES" data-l10n-id="newtab-recommended-stories-toggle"><div slot="nested"></div></moz-toggle></div></div></div><div class="manage-settings-footer"><button id="settings-link" class="external-link" data-l10n-id="newtab-custom-settings"></button></div></div></dialog></span></menu></div>
+    </div>
+    <div id="footer-asrouter-container" role="presentation"></div>
+    <script src="about:home?jscache"></script>
+    <script src="chrome://browser/content/contentTheme.js"></script>
+    <script src="resource://newtab/data/content/vendor.bundle.js"></script>
+    <script src="resource://newtab/data/content/activity-stream.bundle.js"></script>
+    <script src="resource://newtab/data/content/newtab-render.js"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-toggle.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-badge.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-button.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-button-group.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-input-text.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-input-search.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-box-button.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-message-bar.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-radio-group.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-select.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-reorderable-list.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/panel-list.js"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-support-link.mjs"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-checkbox.mjs"></script>
+  </body>
+</html>
+window.__FROM_STARTUP_CACHE__ = true;
+window.__STARTUP_STATE__ = {
+	"TopSites": {
+		"initialized": false,
+		"rows": [],
+		"editForm": null,
+		"showSearchShortcutsForm": false,
+		"searchShortcuts": [
+			{
+				"keyword": "@google",
+				"shortURL": "google",
+				"url": "https://google.com",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/google-com@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/google-com.ico"
+			},
+			{
+				"keyword": "@bing",
+				"shortURL": "bing",
+				"url": "https://bing.com",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/bing-com@2x.svg",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/bing-com.ico"
+			},
+			{
+				"keyword": "@duckduckgo",
+				"shortURL": "duckduckgo",
+				"url": "https://duckduckgo.com",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/duckduckgo-com@2x.svg",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/duckduckgo-com.ico"
+			},
+			{
+				"keyword": "@wikipedia",
+				"shortURL": "wikipedia",
+				"url": "https://wikipedia.org",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/wikipedia-org@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/wikipedia-org.ico"
+			}
+		],
+		"sov": {
+			"ready": false,
+			"positions": []
+		}
+	},
+	"App": {
+		"initialized": true,
+		"locale": "en-US",
+		"isForStartupCache": {
+			"App": true,
+			"TopSites": true,
+			"DiscoveryStream": true,
+			"Weather": true,
+			"Wallpaper": true
+		},
+		"customizeMenuVisible": false
+	},
+	"Ads": {
+		"initialized": false,
+		"lastUpdated": null,
+		"tiles": {},
+		"spocs": {},
+		"spocPlacements": {}
+	},
+	"Prefs": {
+		"initialized": true,
+		"values": {
+			"default.sites": "https://www.wikipedia.org/,https://www.youtube.com/,https://www.reddit.com/,https://addons.mozilla.org",
+			"feeds.topsites": true,
+			"hideTopSitesTitle": false,
+			"hideLogo": false,
+			"showSponsored": true,
+			"system.showSponsored": false,
+			"showSponsoredTopSites": true,
+			"mobileDownloadModal.enabled": false,
+			"mobileDownloadModal.variant-a": false,
+			"mobileDownloadModal.variant-b": false,
+			"mobileDownloadModal.variant-c": false,
+			"discoverystream.merino-provider.ohttp.enabled": false,
+			"unifiedAds.ohttp.enabled": true,
+			"unifiedAds.adsFeed.enabled": false,
+			"unifiedAds.tiles.enabled": true,
+			"unifiedAds.spocs.enabled": true,
+			"unifiedAds.endpoint": "https://ads.mozilla.org/",
+			"unifiedAds.blockedAds": "",
+			"system.showWeather": false,
+			"showWeather": true,
+			"system.showWeatherOptIn": false,
+			"discoverystream.optIn-region-weather-config": "DE,GB,FR,ES,IT,CH,AT,BE,IE,NL,PL,CZ,SE,SG,HU,SK,FI,DK,NO,PT",
+			"weather.optInDisplayed": true,
+			"weather.optInAccepted": false,
+			"weather.staticData.enabled": true,
+			"weather.query": "",
+			"weather.locationSearchEnabled": true,
+			"weather.temperatureUnits": "c",
+			"weather.display": "detailed",
+			"weather.reportEndpoint": "https://merino.services.mozilla.com/api/v1/suggest",
+			"weather.hourlyEndpoint": "https://merino.services.mozilla.com/api/v1/weather/hourly-forecasts",
+			"sports.worldCup.teamsEndpoint": "https://merino.services.mozilla.com/api/v1/wcs/teams",
+			"sports.worldCup.matchesEndpoint": "https://merino.services.mozilla.com/api/v1/wcs/matches",
+			"sports.worldCup.liveEndpoint": "https://merino.services.mozilla.com/api/v1/wcs/live",
+			"sports.worldCup.watchLiveEndpoint": "https://merino.services.mozilla.com/api/v1/wcs/watch-links",
+			"widgets.sportsWidget.pollIdleMs": 21600000,
+			"widgets.sportsWidget.pollMatchDayMs": 1800000,
+			"widgets.sportsWidget.pollLiveMs": 180000,
+			"widgets.sportsWidget.pollPregameLeadMs": 600000,
+			"images.smart": true,
+			"pocketCta": "{\"cta_button\":\"\",\"cta_text\":\"\",\"cta_url\":\"\",\"use_cta\":false}",
+			"showSearch": true,
+			"logowordmark.alwaysVisible": true,
+			"topSitesRows": 1,
+			"topSitesMaxSitesPerRow": 8,
+			"telemetry": true,
+			"telemetry.ut.events": false,
+			"telemetry.structuredIngestion.endpoint": "https://incoming.telemetry.mozilla.org/submit",
+			"telemetry.privatePing.enabled": true,
+			"telemetry.surfaceId": "NEW_TAB_EN_INTL",
+			"telemetry.privatePing.redactNewtabPing.enabled": true,
+			"telemetry.privatePing.inferredInterests.enabled": false,
+			"section.highlights.includeVisited": true,
+			"section.highlights.includeBookmarks": true,
+			"section.highlights.includeDownloads": true,
+			"section.highlights.rows": 1,
+			"feeds.section.topstories": true,
+			"section.topstories.rows": 1,
+			"sectionOrder": "topsites,topstories,highlights",
+			"newtabWallpapers.enabled": true,
+			"newtabWallpapers.user.enabled": false,
+			"newtabWallpapers.customColor.enabled": true,
+			"newtabWallpapers.customWallpaper.enabled": true,
+			"newtabWallpapers.customWallpaper.uuid": "",
+			"newtabWallpapers.customWallpaper.uploadedPreviously": false,
+			"newtabWallpapers.customWallpaper.fileSize.enabled": false,
+			"newtabWallpapers.customWallpaper.fileSize": 0,
+			"newtabWallpapers.customWallpaper.theme": "",
+			"newtabAdSize.leaderboard": false,
+			"newtabAdSize.leaderboard.position": "3",
+			"newtabAdSize.billboard": false,
+			"newtabAdSize.billboard.position": "3",
+			"newtabAdSize.mediumRectangle": false,
+			"discoverystream.promoCard.enabled": false,
+			"discoverystream.promoCard.visible": true,
+			"discoverystream.sections.enabled": false,
+			"discoverystream.sections.personalization.enabled": true,
+			"discoverystream.sections.customizeMenuPanel.enabled": true,
+			"discoverystream.sections.cards.enabled": true,
+			"discoverystream.sections.contextualAds.enabled": false,
+			"discoverystream.sections.personalization.inferred.enabled": false,
+			"discoverystream.dailyBrief.sectionId": "top_stories_section",
+			"discoverystream.dailyBrief.enabled": false,
+			"discoverystream.sections.layout": "7-double-row-2-ad",
+			"discoverystream.shortcuts.personalization.enabled": true,
+			"discoverystream.shortcuts.force_log.enabled": false,
+			"discoverystream.attribution.enabled": false,
+			"discoverystream.sections.personalization.inferred.user.enabled": true,
+			"discoverystream.sections.personalization.inferred.model.override": "",
+			"discoverystream.reportAds.enabled": true,
+			"discoverystream.sections.following": "",
+			"discoverystream.sections.blocked": "",
+			"discoverystream.sections.interestPicker.enabled": false,
+			"discoverystream.sections.interestPicker.visibleSections": "",
+			"discoverystream.spoc-positions": "2,4,8,13,17,20",
+			"discoverystream.placements.contextualSpocs": "newtab_stories_1, newtab_stories_2, newtab_stories_3, newtab_stories_4, newtab_stories_5, newtab_stories_6",
+			"discoverystream.placements.contextualSpocs.counts": "1, 1, 1, 1, 1, 1",
+			"discoverystream.placements.contextualBanners": "",
+			"discoverystream.placements.contextualBanners.counts": "",
+			"discoverystream.placements.spocs": "newtab_stories_1, newtab_stories_2, newtab_stories_3, newtab_stories_4, newtab_stories_5, newtab_stories_6",
+			"discoverystream.placements.spocs.counts": "1,1,1,1,1,1",
+			"discoverystream.placements.tiles": "newtab_tile_1, newtab_tile_2, newtab_tile_3",
+			"discoverystream.placements.tiles.counts": "1, 1, 1",
+			"discoverystream.imageProxy.enabled": true,
+			"newtabWallpapers.highlightEnabled": false,
+			"newtabWallpapers.highlightDismissed": false,
+			"newtabWallpapers.highlightSeenCounter": 0,
+			"newtabWallpapers.highlightHeaderText": "",
+			"newtabWallpapers.highlightContentText": "",
+			"newtabWallpapers.highlightCtaText": "",
+			"newtabWallpapers.wallpaper": "",
+			"newtabWallpapers.initialWallpaper": "",
+			"sov.enabled": false,
+			"sov.name": "SOV-20251122215625",
+			"sov.frecency.exposure": false,
+			"sov.amp.allocation": "100, 100, 100",
+			"sov.frecency.allocation": "0, 0, 0",
+			"widgets.system.enabled": false,
+			"widgets.enabled": true,
+			"widgets.lists.enabled": true,
+			"widgets.lists.maxLists": 10,
+			"widgets.lists.maxListItems": 100,
+			"widgets.system.lists.enabled": false,
+			"widgets.lists.interaction": false,
+			"widgets.lists.badge.enabled": false,
+			"widgets.lists.badge.label": "",
+			"widgets.maximized": true,
+			"widgets.system.maximized": false,
+			"widgets.row.expanded": false,
+			"widgets.focusTimer.enabled": true,
+			"widgets.system.focusTimer.enabled": false,
+			"widgets.focusTimer.interaction": false,
+			"widgets.focusTimer.showSystemNotifications": false,
+			"widgets.weatherForecast.enabled": true,
+			"widgets.weather.enabled": true,
+			"widgets.system.weather.enabled": false,
+			"widgets.system.weatherForecast.enabled": false,
+			"widgets.weatherForecast.interaction": false,
+			"widgets.weather.size": "small",
+			"widgets.clocks.enabled": true,
+			"widgets.system.clocks.enabled": false,
+			"widgets.defaultSize": "medium",
+			"widgets.lists.size": "",
+			"widgets.focusTimer.size": "",
+			"widgets.sportsWidget.enabled": true,
+			"widgets.system.sportsWidget.enabled": false,
+			"widgets.sportsWidget.size": "",
+			"widgets.sportsWidget.live.enabled": false,
+			"widgets.sports.forceLiveDataTrustable": false,
+			"widgets.sportsWidget.interaction": false,
+			"widgets.clocks.size": "",
+			"widgets.clocks.hourFormat": "",
+			"widgets.clocks.zones": "",
+			"widgets.feedback.enabled": false,
+			"widgets.hideAllToast.enabled": false,
+			"widgets.order": "",
+			"improvesearch.noDefaultSearchTile": true,
+			"improvesearch.topSiteSearchShortcuts.searchEngines": "google",
+			"improvesearch.topSiteSearchShortcuts.havePinned": "",
+			"asrouter.devtoolsEnabled": false,
+			"discoverystream.flight.blocks": "{}",
+			"discoverystream.config": "{\"collapsible\":true,\"enabled\":true}",
+			"discoverystream.endpoints": "https://getpocket.cdn.mozilla.net/,https://firefox-api-proxy.cdn.mozilla.net/,https://spocs.getpocket.com/,https://merino.services.mozilla.com/,https://ads.mozilla.org/",
+			"discoverystream.region-basic-layout": false,
+			"discoverystream.spoc.impressions": "{}",
+			"discoverystream.endpointSpocsClear": "https://spocs.getpocket.com/user",
+			"discoverystream.rec.impressions": "{}",
+			"discoverystream.topicSelection.enabled": false,
+			"discoverystream.topicSelection.topics": "business, arts, food, health, finance, government, sports, tech, travel, education-science, society",
+			"discoverystream.topicSelection.selectedTopics": "",
+			"discoverystream.topicSelection.suggestedTopics": "business, arts, government",
+			"discoverystream.topicSelection.hasBeenUpdatedPreviously": false,
+			"discoverystream.topicSelection.onboarding.displayCount": 0,
+			"discoverystream.topicSelection.onboarding.maybeDisplay": true,
+			"discoverystream.topicSelection.onboarding.lastDisplayed": "",
+			"discoverystream.topicSelection.onboarding.displayTimeout": 0,
+			"discoverystream.topicSelection.onboarding.enabled": false,
+			"discoverystream.topicLabels.enabled": false,
+			"discoverystream.spocs.onDemand": false,
+			"discoverystream.spocs.startupCache.enabled": false,
+			"discoverystream.publisherFavicon.enabled": true,
+			"discoverystream.sections.clientLayout.enabled": false,
+			"support.url": "https://support.mozilla.org/1/firefox/151.0/Linux/en-US/new-tab",
+			"privacyInfo.url": "https://support.mozilla.org/1/firefox/151.0/Linux/en-US/sponsor-privacy",
+			"caretBlinkCount": 5,
+			"caretBlinkTime": 1200,
+			"showSponsoredCheckboxes": true,
+			"activationWindow.variant": "",
+			"nova.enabled": true,
+			"selfLoading.enabled": true,
+			"remote-renderer.enabled": false,
+			"logo.variation": "",
+			"feeds.startupcacheinit": true,
+			"feeds.aboutpreferences": true,
+			"feeds.newtabinit": true,
+			"feeds.places": true,
+			"feeds.prefs": true,
+			"feeds.sections": true,
+			"feeds.section.highlights": false,
+			"feeds.system.topstories": true,
+			"feeds.systemtick": true,
+			"feeds.telemetry": true,
+			"feeds.favicon": true,
+			"feeds.system.topsites": true,
+			"feeds.discoverystreamfeed": true,
+			"feeds.sectionslayoutfeed": true,
+			"feeds.wallpaperfeed": true,
+			"feeds.weatherfeed": true,
+			"feeds.adsfeed": true,
+			"feeds.inferredpersonalizationfeed": true,
+			"feeds.smartshortcutsfeed": true,
+			"feeds.newtabattributionfeed": true,
+			"feeds.newtabmessaging": true,
+			"feeds.listsfeed": true,
+			"feeds.sportsfeed": true,
+			"feeds.timerfeed": true,
+			"feeds.externalcomponentsfeed": true,
+			"isPrivateBrowsingEnabled": true,
+			"platform": "linux",
+			"region": "IN",
+			"fxa_endpoint": "https://accounts.firefox.com/",
+			"appUpdateChannel": "release",
+			"improvesearch.topSiteSearchShortcuts": true,
+			"mayHaveSponsoredTopSites": true,
+			"featureConfig": {
+				"customizationMenuEnabled": null,
+				"topSitesContileEnabled": true
+			},
+			"pocketConfig": {
+				"contileTopsitesPositions": "0,1,2",
+				"spocAdTypes": "",
+				"spocZoneIds": "",
+				"spocSiteId": "",
+				"widgetPositions": "",
+				"hybridLayout": false,
+				"hideCardBackground": false,
+				"fourCardLayout": false,
+				"newFooterSection": false,
+				"hideDescriptions": true,
+				"hideDescriptionsRegions": "",
+				"compactGrid": false,
+				"compactImages": false,
+				"imageGradient": false,
+				"titleLines": 3,
+				"descLines": 3,
+				"readTime": true,
+				"newSponsoredLabel": false,
+				"ctaButtonSponsors": "",
+				"ctaButtonVariant": "",
+				"regionStoriesConfig": "US,DE,CA,GB,IE,CH,AT,BE,IN,FR,IT,ES",
+				"merinoProviderEndpoint": "merino.services.mozilla.com",
+				"regionStoriesBlock": "",
+				"localeListConfig": "",
+				"regionSpocsConfig": "US,CA,DE,GB,FR,IT,ES",
+				"pocketFeedParameters": "",
+				"pocketStoriesHeadlineId": "newtab-section-header-stories"
+			},
+			"smartShortcutsConfig": {},
+			"widgetsConfig": {},
+			"trainhopConfig": {
+				"smartShortcuts": {
+					"eta": 0,
+					"enabled": true,
+					"features": [
+						"frec",
+						"rece"
+					],
+					"force_log": true,
+					"click_bonus": 1,
+					"frec_weight": 70,
+					"rece_weight": 30,
+					"thom_weight": 0,
+					"over_sample_multiplier": 2
+				},
+				"widgets": {
+					"order": "sportsWidget,clocks,weather,focusTimer,lists",
+					"enabled": true,
+					"listsSize": "medium",
+					"maximized": true,
+					"timerSize": "medium",
+					"clocksSize": "medium",
+					"weatherSize": "small",
+					"listsEnabled": true,
+					"timerEnabled": true,
+					"clocksEnabled": true,
+					"weatherEnabled": true,
+					"sportsWidgetSize": "medium",
+					"hideAllToastEnabled": true,
+					"sportsWidgetEnabled": true
+				},
+				"weather": {
+					"enabled": true,
+					"weatherOptInEnabled": false
+				},
+				"sports": {
+					"enabled": true,
+					"liveEnabled": true
+				},
+				"logo": {
+					"variation": "spin-smooth"
+				}
+			},
+			"adsBackendConfig": {},
+			"discoverystream.enabled": true,
+			"discoverystream.hardcoded-basic-layout": false,
+			"discoverystream.spocs-endpoint": "",
+			"discoverystream.spocs-endpoint-query": "",
+			"discoverystream.sections.personalization.inferred.debug.override": "",
+			"newNewtabExperience.colors": "#004CA4,#009E97,#7550C2,#B63B39,#C96A00,#CA9600,#CC527F"
+		}
+	},
+	"Dialog": {
+		"visible": false,
+		"data": {}
+	},
+	"Sections": [
+		{
+			"title": {
+				"id": "newtab-section-header-stories"
+			},
+			"rows": [],
+			"enabled": true,
+			"id": "topstories",
+			"pref": {
+				"titleString": {
+					"id": "home-prefs-recommended-by-header-generic"
+				},
+				"descString": {
+					"id": "home-prefs-recommended-by-description-generic"
+				},
+				"nestedPrefs": [],
+				"learnMore": {
+					"link": {
+						"href": "https://getpocket.com/firefox/new_tab_learn_more",
+						"id": "home-prefs-recommended-by-learn-more"
+					}
+				},
+				"feed": "feeds.section.topstories"
+			},
+			"eventSource": "TOP_STORIES",
+			"learnMore": {
+				"link": {
+					"href": "https://getpocket.com/firefox/new_tab_learn_more",
+					"message": {
+						"id": "newtab-pocket-learn-more"
+					}
+				}
+			},
+			"compactCards": false,
+			"rowsPref": "section.topstories.rows",
+			"maxRows": 4,
+			"availableLinkMenuOptions": [
+				"CheckBookmark",
+				"Separator",
+				"OpenInNewWindow",
+				"OpenInPrivateWindow",
+				"Separator",
+				"BlockUrl"
+			],
+			"emptyState": {
+				"message": {
+					"id": "newtab-empty-section-topstories-generic"
+				},
+				"icon": "check"
+			},
+			"shouldSendImpressionStats": true,
+			"dedupeFrom": [
+				"highlights"
+			],
+			"options": {},
+			"contextMenuOptions": [
+				"CheckBookmark",
+				"Separator",
+				"OpenInNewWindow",
+				"OpenInPrivateWindow",
+				"Separator",
+				"BlockUrl"
+			],
+			"initialized": false,
+			"dedupeConfigurations": [
+				{
+					"id": "topstories",
+					"dedupeFrom": [
+						"highlights"
+					]
+				}
+			]
+		},
+		{
+			"title": {
+				"id": "newtab-section-header-recent-activity"
+			},
+			"rows": [],
+			"enabled": false,
+			"id": "highlights",
+			"pref": {
+				"titleString": {
+					"id": "home-prefs-recent-activity-header"
+				},
+				"descString": {
+					"id": "home-prefs-recent-activity-description"
+				},
+				"nestedPrefs": [
+					{
+						"name": "section.highlights.includeVisited",
+						"titleString": "home-prefs-highlights-option-visited-pages"
+					},
+					{
+						"name": "section.highlights.includeBookmarks",
+						"titleString": "home-prefs-highlights-options-bookmarks"
+					},
+					{
+						"name": "section.highlights.includeDownloads",
+						"titleString": "home-prefs-highlights-option-most-recent-download"
+					}
+				],
+				"feed": "feeds.section.highlights"
+			},
+			"shouldHidePref": false,
+			"eventSource": "HIGHLIGHTS",
+			"icon": "chrome://global/skin/icons/highlights.svg",
+			"compactCards": true,
+			"rowsPref": "section.highlights.rows",
+			"maxRows": 4,
+			"emptyState": {
+				"message": {
+					"id": "newtab-empty-section-highlights"
+				},
+				"icon": "chrome://global/skin/icons/highlights.svg"
+			},
+			"shouldSendImpressionStats": false,
+			"options": {},
+			"initialized": false
+		}
+	],
+	"Messages": {
+		"isVisible": true,
+		"portID": "",
+		"messageData": {}
+	},
+	"Notifications": {
+		"showNotifications": false,
+		"toastCounter": 0,
+		"toastId": "",
+		"toastData": {},
+		"toastQueue": []
+	},
+	"Pocket": {
+		"pocketCta": {},
+		"waitingForSpoc": true
+	},
+	"InferredPersonalization": {
+		"initialized": false,
+		"lastUpdated": null,
+		"inferredInterests": {},
+		"coarseInferredInterests": {},
+		"coarsePrivateInferredInterests": {},
+		"debugFeatures": null,
+		"inferredTelemetrySettingsOverrides": {}
+	},
+	"DiscoveryStream": {
+		"config": {
+			"collapsible": true,
+			"enabled": true
+		},
+		"layout": [
+			{
+				"width": 12,
+				"components": [
+					{
+						"type": "TopSites",
+						"header": {
+							"title": {
+								"id": "newtab-section-header-topsites"
+							}
+						},
+						"properties": {}
+					},
+					{
+						"type": "Message",
+						"header": {
+							"title": {
+								"id": "newtab-section-header-stories"
+							},
+							"subtitle": "",
+							"link_text": {
+								"id": "newtab-pocket-learn-more"
+							},
+							"link_url": "",
+							"icon": "chrome://global/skin/icons/pocket.svg"
+						},
+						"styles": {
+							".ds-message": "margin-block-end: -20px"
+						}
+					},
+					{
+						"type": "CardGrid",
+						"properties": {
+							"items": 24,
+							"hybridLayout": false,
+							"hideCardBackground": false,
+							"fourCardLayout": false,
+							"compactGrid": false,
+							"ctaButtonSponsors": [
+								""
+							],
+							"ctaButtonVariant": ""
+						},
+						"widgets": {
+							"positions": [],
+							"data": [
+								{
+									"type": "TopicsWidget"
+								}
+							]
+						},
+						"cta_variant": "link",
+						"header": {
+							"title": ""
+						},
+						"placement": {
+							"name": "newtab_spocs",
+							"ad_types": [
+								3617
+							],
+							"zone_ids": [
+								217758,
+								217995
+							]
+						},
+						"feed": {
+							"embed_reference": null,
+							"url": "https://merino.services.mozilla.com/api/v1/curated-recommendations"
+						},
+						"spocs": {
+							"probability": 1,
+							"positions": [
+								{
+									"index": 2
+								},
+								{
+									"index": 4
+								},
+								{
+									"index": 8
+								},
+								{
+									"index": 13
+								},
+								{
+									"index": 17
+								},
+								{
+									"index": 20
+								}
+							]
+						}
+					},
+					{
+						"type": "Navigation",
+						"newFooterSection": false,
+						"properties": {
+							"alignment": "left-align",
+							"extraLinks": [
+								{
+									"name": "Career",
+									"url": "https://getpocket.com/explore/career?utm_source=pocket-newtab"
+								},
+								{
+									"name": "Technology",
+									"url": "https://getpocket.com/explore/technology?utm_source=pocket-newtab"
+								}
+							],
+							"privacyNoticeURL": {
+								"url": "https://www.mozilla.org/privacy/firefox/#recommend-relevant-content",
+								"title": {
+									"id": "newtab-section-menu-privacy-notice"
+								}
+							}
+						},
+						"styles": {
+							".ds-navigation": "margin-block-start: -10px;"
+						}
+					}
+				]
+			}
+		],
+		"topicsLoading": false,
+		"feeds": {
+			"data": {
+				"https://merino.services.mozilla.com/api/v1/curated-recommendations": {
+					"lastUpdated": 1781063302065,
+					"personalized": false,
+					"sectionsEnabled": false,
+					"data": {
+						"settings": {},
+						"sections": [],
+						"interestPicker": {},
+						"recommendations": [
+							{
+								"id": "e754200e-ee2b-45a1-a339-bba5ff47c18e",
+								"scheduled_corpus_item_id": "ca0a3cff-c83a-4041-aa2a-1f79c4f0d8ab",
+								"corpus_item_id": "e754200e-ee2b-45a1-a339-bba5ff47c18e",
+								"features": {
+									"t_arts": 1
+								},
+								"excerpt": "Peddi borrows Tamil anti-caste cinema’s themes, imagery, and language of resistance, but misses the ideological clarity that recognises caste oppression and patriarchy as intertwined systems.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/1abac936bfc82857cb35c956f65f5e3df28d09dc4ae283d8ff992ae7302fbae3_10915.ico",
+								"isTimeSensitive": false,
+								"publisher": "Newslaundry",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/b2c6cdad-b7d6-46f2-81ef-66f43edb509d.jpeg",
+								"received_rank": 0,
+								"recommended_at": 1781063301592,
+								"title": "Peddi Wants the Politics of Tamil Anti-Caste Cinema, but Without Its Progressive Vision",
+								"topic": "arts",
+								"url": "https://www.newslaundry.com/2026/06/08/peddi-wants-the-politics-of-tamil-anti-caste-cinema-but-without-its-progressive-vision?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "7f30e9ee-b70c-45ec-8b9c-2fcec2fa4181",
+								"scheduled_corpus_item_id": "1c05beca-2e51-4111-a207-0395bd4f7960",
+								"corpus_item_id": "7f30e9ee-b70c-45ec-8b9c-2fcec2fa4181",
+								"features": {
+									"t_finance": 1
+								},
+								"excerpt": "One of the most closely watched components of government employees’ salaries and pensions, here’s a look at if DA is subject to income-tax, whether it must be reported in your income tax returns filing and more.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/63a8a3ba4f8871366fc6fa9a2da42a36c5b8b6a843b800796d73566ad254db9d_1058.png",
+								"isTimeSensitive": false,
+								"publisher": "Mint",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/f0ac8b41-0dd2-4d90-adcf-96155787a196.jpeg",
+								"received_rank": 1,
+								"recommended_at": 1781063301592,
+								"title": "Dearness Allowance: How DA Is Treated Under Income Tax, Explained",
+								"topic": "finance",
+								"url": "https://www.livemint.com/money/personal-finance/dearness-allowance-how-da-treated-under-income-tax-slabs-credit-salary-report-itr-filing-government-employees-explained-11780993716310.html?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "12a52264-4589-420e-876e-7b54a74e77b0",
+								"scheduled_corpus_item_id": "473e8c44-d062-4745-bb23-cf5bd77227b5",
+								"corpus_item_id": "12a52264-4589-420e-876e-7b54a74e77b0",
+								"features": {
+									"t_career": 1
+								},
+								"excerpt": "Don’t follow outdated career myths that aren’t relevant in the AI era, Instead, focus on becoming known for the value you create and the humanity you bring to work.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/cea57c26eabac2ae24eda69de50ff7c67e3d57ad393c43904a68b51b9e6aca44_2509.png",
+								"isTimeSensitive": false,
+								"publisher": "Forbes",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/658a7d24-1707-4e44-ac74-c9a842a01e59.jpeg",
+								"received_rank": 2,
+								"recommended_at": 1781063301592,
+								"title": "Career Advice That’s Holding You Back: 11 Career Myths to Stop Believing",
+								"topic": "career",
+								"url": "https://www.forbes.com/sites/williamarruda/2026/06/09/career-advice-thats-holding-you-back-11-career-myths-to-stop-believing/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "f2bb1fda-413f-454f-9b9c-a5e37a4f6611",
+								"scheduled_corpus_item_id": "20bd46c8-d4f4-4564-8bf7-0bdd7326bc84",
+								"corpus_item_id": "f2bb1fda-413f-454f-9b9c-a5e37a4f6611",
+								"features": {
+									"t_food": 1
+								},
+								"excerpt": "Not all fruit and veg is equal for getting nutrients called flavanols, say researchers.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/c0924b1ab28c6bf0d80a0ca6c8d4c20532b8cf27da8ecf28d5e57109fe0b1bfb_662.png",
+								"isTimeSensitive": false,
+								"publisher": "BBC",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/480e78fb-5cf9-44ff-b98b-992d66afb69f.jpeg",
+								"received_rank": 3,
+								"recommended_at": 1781063301592,
+								"title": "Top Five-a-Day Foods New Study Says Your Heart Needs",
+								"topic": "food",
+								"url": "https://www.bbc.com/news/articles/ce3p3z5d63po?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "3cf5bb54-5b65-4410-bcac-9a1c1f1870dc",
+								"scheduled_corpus_item_id": "3e1abb87-e12b-4f2f-abf4-26595825251f",
+								"corpus_item_id": "3cf5bb54-5b65-4410-bcac-9a1c1f1870dc",
+								"features": {
+									"t_business": 1
+								},
+								"excerpt": "The World Bank remains optimistic about India’s growth outlook despite global uncertainties, citing strong domestic demand, business investment, and expanding trade partnerships as key growth drivers.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/c3b91056db10718e82153735b62b7a8b1b4a35311644b557a72d4553d4d41d77_170278.oct",
+								"isTimeSensitive": false,
+								"publisher": "Outlook",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/ec71004a-0c04-4155-9a2a-94d22fc1889f.jpeg",
+								"received_rank": 4,
+								"recommended_at": 1781063301592,
+								"title": "World Bank Sees India’s Growth Staying Strong Despite Global Headwinds",
+								"topic": "business",
+								"url": "https://www.outlookbusiness.com/economy-and-policy/world-bank-sees-indias-growth-staying-strong-despite-global-headwinds?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "aae8dde8-3a59-447a-abc6-280b67a0c3a5",
+								"scheduled_corpus_item_id": "49f3e1dc-cdcf-4645-a45e-a5c0679574c3",
+								"corpus_item_id": "aae8dde8-3a59-447a-abc6-280b67a0c3a5",
+								"features": {
+									"t_career": 1
+								},
+								"excerpt": "Chandrasekaran acknowledged AI’s transformative impact on the industry, emphasizing five emerging opportunities: updating tech functions, reimagining business operations, managing AI, and exploring sovereign and physical AI., Companies, Times Now",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/4a7d254cf5884921a258c78f277cd1ce2e9a51e1c6eed7e8bcbd718bd0da2a00_1847.png",
+								"isTimeSensitive": false,
+								"publisher": "Times Now",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/149c2e02-da5d-4297-a5b6-f26ff0b0a060.jpeg",
+								"received_rank": 5,
+								"recommended_at": 1781063301592,
+								"title": "TCS to Have As Many AI Agents As Human Employees: N Chandraskaran",
+								"topic": "career",
+								"url": "https://www.timesnownews.com/business-economy/companies/tcs-to-have-as-many-ai-agents-as-human-employees-n-chandraskaran-article-154531025?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "26b5af2b-ca7a-4c43-ba8e-5ab5d95917eb",
+								"scheduled_corpus_item_id": "4823d266-f85d-4414-bf62-106e87f7a758",
+								"corpus_item_id": "26b5af2b-ca7a-4c43-ba8e-5ab5d95917eb",
+								"features": {
+									"t_arts": 1
+								},
+								"excerpt": "25 years after its release, Lagaan remains iconic for its powerful story, strong performances, Oscar nomination, and lasting impact on Indian cinema.",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "News18",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/f32986e1-aa8a-447d-9206-9191fb24fcef.jpeg",
+								"received_rank": 6,
+								"recommended_at": 1781063301592,
+								"title": "25 Years of Lagaan: Why Aamir Khan’s Oscar-Nominated Epic Is Still Considered a Bollywood Masterpiece?",
+								"topic": "arts",
+								"url": "https://www.news18.com/movies/bollywood/25-years-of-lagaan-why-aamir-khans-oscar-nominated-epic-is-still-considered-a-bollywood-masterpiece-ws-l-10139473.html?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "2dd24f5a-b00f-4acc-88f7-6f27d16d67a5",
+								"scheduled_corpus_item_id": "40251607-bea3-4fdd-b1bc-b9d841ad3da7",
+								"corpus_item_id": "2dd24f5a-b00f-4acc-88f7-6f27d16d67a5",
+								"features": {
+									"t_government": 1
+								},
+								"excerpt": "Mamata Banerjee's once-dominant Trinamool Congress party is unravelling, weeks after losing power in West Bengal.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/c0924b1ab28c6bf0d80a0ca6c8d4c20532b8cf27da8ecf28d5e57109fe0b1bfb_662.png",
+								"isTimeSensitive": false,
+								"publisher": "BBC",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/03998ab5-bcff-46ef-ad45-a44ae65aa825.jpeg",
+								"received_rank": 7,
+								"recommended_at": 1781063301592,
+								"title": "How One of India’s Most Successful Female Politicians Is Losing Her Party",
+								"topic": "government",
+								"url": "https://www.bbc.com/news/articles/cx2w4y6l9yqo?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "856b7897-5244-4c2d-a179-ca0daaf0dd4c",
+								"scheduled_corpus_item_id": "6123690f-8a22-40ce-906f-dc222a782052",
+								"corpus_item_id": "856b7897-5244-4c2d-a179-ca0daaf0dd4c",
+								"features": {
+									"t_sports": 1
+								},
+								"excerpt": "Find out why How LeBron James Redefined the Modern Athlete was selected for TIME‘s 2026 list of the most influential people in sports.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/6bdc80aaa6508bbb127c62edd064b3228c6d36877042236992650de6e35558d6_2342.png",
+								"isTimeSensitive": false,
+								"publisher": "Time",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/ec05d236-86b8-4fff-b0a8-0d7a90da09a3.jpeg",
+								"received_rank": 8,
+								"recommended_at": 1781063301592,
+								"title": "How LeBron James Redefined the Modern Athlete",
+								"topic": "sports",
+								"url": "https://time.com/collection/time100-sports/2026/lebron-james/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "e8a31a7d-23e9-49de-bac7-99d69a7a535e",
+								"scheduled_corpus_item_id": "c0037fa0-9f34-406e-81a4-0611797e96e7",
+								"corpus_item_id": "e8a31a7d-23e9-49de-bac7-99d69a7a535e",
+								"features": {
+									"t_hobbies": 1
+								},
+								"excerpt": "007 First Light demonstrates how licensed games can evolve beyond movie tie-ins to become compelling standalone experiences. Alongside titles such as Indiana Jones and the Great Circle and Hogwarts Legacy, it showcases the growing influence of original storytelling in modern gaming.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/1d85b8265526b74dd994016f0c15fc2a335e557bf3b5b4c4c7abc60dcb4858ca_38050.png",
+								"isTimeSensitive": false,
+								"publisher": "Telegana Today",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/aa13f9a2-7343-45c7-9075-aa2a5c72573e.jpeg",
+								"received_rank": 9,
+								"recommended_at": 1781063301592,
+								"title": "Why 007 First Light Redefines the Future of Licensed Video Games",
+								"topic": "hobbies",
+								"url": "https://telanganatoday.com/why-007-first-light-redefines-the-future-of-licensed-video-games?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "c93d74fd-dffd-4c17-9ff2-2e7811cda008",
+								"scheduled_corpus_item_id": "127c2c20-fe46-440b-88e2-82d01c2e5545",
+								"corpus_item_id": "c93d74fd-dffd-4c17-9ff2-2e7811cda008",
+								"features": {
+									"t_society": 1
+								},
+								"excerpt": "Looking for the ideal self-care ritual? We asked an astrologist to give us exactly what works best for you, based on your moon sign.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/35c4afee3fd9d5dbf72dd04c0c4fb2376d36de9defdf1aafb7a838f7291ee549_2406.webp",
+								"isTimeSensitive": false,
+								"publisher": "VICE",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/cb47e2e0-b6a3-438e-b2ec-d8e8c5a575df.jpeg",
+								"received_rank": 10,
+								"recommended_at": 1781063301592,
+								"title": "The Perfect Self-Care Ritual for You, Based on Your Moon Sign",
+								"topic": "society",
+								"url": "https://www.vice.com/en/article/the-perfect-self-care-ritual-for-you-based-on-your-moon-sign/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "7bf4e150-1ef3-4524-bee6-e448a64559c5",
+								"scheduled_corpus_item_id": "64ec384c-4794-40ff-a373-26dcc3a93a54",
+								"corpus_item_id": "7bf4e150-1ef3-4524-bee6-e448a64559c5",
+								"features": {
+									"t_tech": 1
+								},
+								"excerpt": "Generative AI use is surging, raising concerns it may foster addictive patterns similar to social media, gambling and even tobacco. Researchers highlight emotional dependence on chatbots, loss of real-world ties and professional harm, arguing responsibility must be shared.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/059524991576798dfbadd95e8120c52c7078a0d7416ea9b3a5a33e93fb8a056b_33195.oct",
+								"isTimeSensitive": false,
+								"publisher": "Down To Earth",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/32d7793a-f852-4164-b669-5a8dd01906ba.jpeg",
+								"received_rank": 11,
+								"recommended_at": 1781063301592,
+								"title": "If AI Is Addictive, Where Does the Responsibility Lie — With Big Tech or Its Users?",
+								"topic": "tech",
+								"url": "https://www.downtoearth.org.in/science-technology/if-ai-is-addictive-where-does-the-responsibility-lie-with-big-tech-or-its-users?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "a9b3c1e3-0a7e-4185-be36-46dd2d724c47",
+								"scheduled_corpus_item_id": "b34faaf6-b0b3-4393-9ce2-55de45c6d619",
+								"corpus_item_id": "a9b3c1e3-0a7e-4185-be36-46dd2d724c47",
+								"features": {
+									"t_health": 1
+								},
+								"excerpt": "The modern urban consumer is not just trying to get healthier. They are trying to measure health. Health is becoming part of personal identity.",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "NDTV",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/e1fa934f-089e-4005-b669-d161b384d8bd.png",
+								"received_rank": 12,
+								"recommended_at": 1781063301592,
+								"title": "Ozempic, Fitness Apps, Olive Oil: Inside India’s $170 Billion Wellness Rush",
+								"topic": "health",
+								"url": "https://www.ndtv.com/business-news/ozempic-fitness-apps-and-olive-oil-inside-indias-170-billion-wellness-rush-11585408?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "2e546aac-cd07-4b8e-a861-73b64e00aa2f",
+								"scheduled_corpus_item_id": "6ffe673a-171f-49a8-b3e2-0a0d87388b09",
+								"corpus_item_id": "2e546aac-cd07-4b8e-a861-73b64e00aa2f",
+								"features": {
+									"t_society-parenting": 1
+								},
+								"excerpt": "Rising costs are prompting households to temper spending, a new report from Bank of America Institute finds.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/8df439915f8fd081a2945d6847262222da8a720833d7e12a545c56ecfa89f744_387.svg",
+								"isTimeSensitive": false,
+								"publisher": "Axios",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/fd782401-9eaf-40fb-8b2a-aa3fd4750196.jpeg",
+								"received_rank": 13,
+								"recommended_at": 1781063301592,
+								"title": "The Cost of Pet Parenting Is Soaring",
+								"topic": "society-parenting",
+								"url": "https://www.axios.com/local/denver/2026/06/09/cost-of-pet-parenting-soaring-bank-of-america?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "0f9c49e8-cb95-4ff6-adcd-7bff60d486cc",
+								"scheduled_corpus_item_id": "0056b2ae-3e7b-471f-9f09-e8bfbe31422e",
+								"corpus_item_id": "0f9c49e8-cb95-4ff6-adcd-7bff60d486cc",
+								"features": {
+									"t_travel": 1
+								},
+								"excerpt": "With this, the two ends of what officials described as the world’s longest single-tube bi-directional bypass have been connected.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/192f5d0a16a1f211f591ee72ba1ee1a699e75cdc52229daecdff3794c13c3ef1_5781.png",
+								"isTimeSensitive": false,
+								"publisher": "Business Today",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/3f08d281-f639-4376-bff7-e75d93339ed5.jpeg",
+								"received_rank": 14,
+								"recommended_at": 1781063301592,
+								"title": "Zojila Tunnel Breakthrough: The Project That Could Change Travel to Ladakh Forever",
+								"topic": "travel",
+								"url": "https://www.businesstoday.in/india/story/zojila-tunnel-breakthrough-the-project-that-could-change-travel-to-ladakh-forever-535789-2026-06-09?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "d99735bf-3de6-40ce-a345-8b9e25ad647f",
+								"scheduled_corpus_item_id": "3df6fef1-828a-429b-903a-105dacad1317",
+								"corpus_item_id": "d99735bf-3de6-40ce-a345-8b9e25ad647f",
+								"features": {
+									"t_finance": 1
+								},
+								"excerpt": "The Gen Alpha are making money from their online hobbies and managing multiple streams of income from just 13 years old.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/f18c2fa3692f773baf02a6a6f3f2e55a41cb93df06393522b904cb4019afe12c_248894.ico",
+								"isTimeSensitive": false,
+								"publisher": "Fortune",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/3d364bc5-a24e-444e-b161-1fd1d67b1555.jpeg",
+								"received_rank": 15,
+								"recommended_at": 1781063301592,
+								"title": "Around 22 Million Teenagers Are Making Their Pocket Money on Video Games, Online Reselling, and in-Game Platforms Like Roblox",
+								"topic": "finance",
+								"url": "https://fortune.com/2026/06/09/22-million-teens-making-pocket-money-video-games-online-reselling-in-game-platforms-roblox/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "75536523-0a5a-4c99-9285-f8ea71a28df0",
+								"scheduled_corpus_item_id": "ae38ff76-f5d9-43dc-94b9-f25f4b06f478",
+								"corpus_item_id": "75536523-0a5a-4c99-9285-f8ea71a28df0",
+								"features": {
+									"t_sports": 1
+								},
+								"excerpt": "From sand‑based soils to underground heating, explore the mechanics of playing surfaces for the FIFA World Cup.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/2806c118a921fcd8263f5cce62a52286589bd1d720b07f9465c05d2391fae32a_6515.svg",
+								"isTimeSensitive": false,
+								"publisher": "Reuters",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9837df1b-f27b-475d-91e9-1e74d90b3a5c.jpeg",
+								"received_rank": 16,
+								"recommended_at": 1781063301592,
+								"title": "FIFA World Cup 2026: The Science Behind Perfect Football Pitches",
+								"topic": "sports",
+								"url": "https://www.reuters.com/graphics/SOCCER-WORLDCUP/GRASS/lbvgyqdnxvq/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "db7c30f3-9327-48d0-8dbf-8909527863f2",
+								"scheduled_corpus_item_id": "b80d11a9-4c21-4bfa-b7f3-629ce263676f",
+								"corpus_item_id": "db7c30f3-9327-48d0-8dbf-8909527863f2",
+								"features": {
+									"t_education-science": 1
+								},
+								"excerpt": "Concretised and congested areas experience higher temperatures.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/c60d4321c5330939855ea75b23282edd997410b439c0284b713fdd490f1336a5_1326.png",
+								"isTimeSensitive": false,
+								"publisher": "Scroll",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/6cd0e6f0-3a87-445d-aa5b-0a8c5bebb138.jpeg",
+								"received_rank": 17,
+								"recommended_at": 1781063301592,
+								"title": "How Heat Affects You Depends on Your Pincode",
+								"topic": "education-science",
+								"url": "https://scroll.in/video/1093377/how-heat-affects-you-depends-on-your-pincode?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "c011cd99-839e-403c-85b0-9113c57feb34",
+								"scheduled_corpus_item_id": "1d6195f3-dbac-412d-ba07-050d69693d58",
+								"corpus_item_id": "c011cd99-839e-403c-85b0-9113c57feb34",
+								"features": {
+									"t_business": 1
+								},
+								"excerpt": "I’ve come to think of ChatGPT as the business partner I never had—one that I never have to worry about annoying, or vice versa.  Here’s how I use it. ",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/cea57c26eabac2ae24eda69de50ff7c67e3d57ad393c43904a68b51b9e6aca44_2509.png",
+								"isTimeSensitive": false,
+								"publisher": "Forbes",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/83f69bdb-1d6a-46cd-8827-a090b60e5769.jpeg",
+								"received_rank": 18,
+								"recommended_at": 1781063301592,
+								"title": "How Solopreneurs Can Turn ChatGPT Into a Business Partner",
+								"topic": "business",
+								"url": "https://www.forbes.com/sites/aytekintank/2026/06/09/how-solopreneurs-can-turn-chatgpt-into-a-business-partner/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "94a64043-0a52-4d21-8562-817de1b00ef4",
+								"scheduled_corpus_item_id": "c60db7d5-7e6a-42a7-b7d1-93609c8cc378",
+								"corpus_item_id": "94a64043-0a52-4d21-8562-817de1b00ef4",
+								"features": {
+									"t_home": 1
+								},
+								"excerpt": "Once the ultimate symbol of mid-century glamour, conversation pits are returning to modern homes, offering a sophisticated blend of intimacy, architectural drama, and social connection in an increasingly digital world",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "Outlook India",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/0d615d07-c0bb-45c1-9036-4a32ab46398f.jpeg",
+								"received_rank": 19,
+								"recommended_at": 1781063301592,
+								"title": "Why Conversation Pits Are Making a Comeback in Modern Interior Design",
+								"topic": "home",
+								"url": "https://luxe.outlookindia.com/art-design/home/why-conversation-pits-are-making-a-comeback-in-modern-interior-design?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "7d938da7-0a87-4e21-81c7-8594297ccbd7",
+								"scheduled_corpus_item_id": "3b1fd239-f6d2-4708-b385-df9e2e30eab4",
+								"corpus_item_id": "7d938da7-0a87-4e21-81c7-8594297ccbd7",
+								"features": {
+									"t_food": 1
+								},
+								"excerpt": "Time Out has ranked Bengaluru 13th on its World's Best Food Cities 2026 list. The recognition highlights the city's mix of heritage tiffin rooms, military hotels and inventive bars.",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "India Today",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/8795aa1a-f5a8-49aa-8335-cc0847be1c35.jpeg",
+								"received_rank": 20,
+								"recommended_at": 1781063301592,
+								"title": "This Indian City Made It to the World’s Best Food Cities List. It’s Not Delhi or Lucknow",
+								"topic": "food",
+								"url": "https://www.indiatoday.in/lifestyle/food/story/this-indian-city-bengaluru-made-it-to-the-worlds-20-best-food-cities-list-its-not-delhi-or-lucknow-2923951-2026-06-09?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "d0f3ab20-4dd1-4abe-83ca-f98a5fec11c2",
+								"scheduled_corpus_item_id": "38e957da-ce2a-4ae2-939c-3aced25605e7",
+								"corpus_item_id": "d0f3ab20-4dd1-4abe-83ca-f98a5fec11c2",
+								"features": {
+									"t_tech": 1
+								},
+								"excerpt": "Sam Altman and Jakub Pachocki said AI is making the roles of applying human judgment more important.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/7addc2983aebdfbdf988df3809623ad47dcf7d3605aefe0c4158521ffbd4e56e_7337.png",
+								"isTimeSensitive": false,
+								"publisher": "Business Insider",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/795604bf-ea8f-415a-a4b0-f3cef934e8ae.jpeg",
+								"received_rank": 21,
+								"recommended_at": 1781063301592,
+								"title": "Sam Altman Said Automating Everything Will Be ‘Unfulfilling’ and ‘Dangerous’",
+								"topic": "tech",
+								"url": "https://www.businessinsider.com/sam-altman-openai-automating-everything-unfulfilling-dangerous-2026-6?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "98df7edd-c02b-44e2-b3e0-0f22527fa7b9",
+								"scheduled_corpus_item_id": "fca34791-6c42-4b8d-a412-1cd64559edf7",
+								"corpus_item_id": "98df7edd-c02b-44e2-b3e0-0f22527fa7b9",
+								"features": {
+									"t_education-science": 1
+								},
+								"excerpt": "The extraordinary challenge of determining the true shape of Earth reveals the deep value of measurement to scientific progress",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "Aeon",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/7024f084-0049-4aba-aa09-924c94cae53c.false",
+								"received_rank": 22,
+								"recommended_at": 1781063301592,
+								"title": "What shape is the Earth?",
+								"topic": "education-science",
+								"url": "https://aeon.co/essays/why-did-measuring-earths-true-shape-matter-for-science?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "0df05248-eafc-4e1a-a7c8-0871e2daa849",
+								"scheduled_corpus_item_id": "b3caa4a2-b77c-4f08-82ba-722583554bff",
+								"corpus_item_id": "0df05248-eafc-4e1a-a7c8-0871e2daa849",
+								"features": {
+									"t_health": 1
+								},
+								"excerpt": "Leafy greens, berries, and fatty fish are especially beneficial for preventing cognitive decline.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/6bdc80aaa6508bbb127c62edd064b3228c6d36877042236992650de6e35558d6_2342.png",
+								"isTimeSensitive": false,
+								"publisher": "Time",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/0881d094-10c7-4b47-91c1-4487a1d486a8.png",
+								"received_rank": 23,
+								"recommended_at": 1781063301592,
+								"title": "The 6 Best Foods for Brain Health",
+								"topic": "health",
+								"url": "https://time.com/article/2026/06/09/best-foods-brain-health/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "95c96981-7edb-4848-8ed7-8227f7ed6380",
+								"scheduled_corpus_item_id": "325d5fa6-09fc-4b1d-bdc2-e5a6f9bc1e8f",
+								"corpus_item_id": "95c96981-7edb-4848-8ed7-8227f7ed6380",
+								"features": {
+									"t_government": 1
+								},
+								"excerpt": "The rejection comes days after the BJP upended the election by fielding a third candidate, Mahesh Kevat, against Natarajan and then mounting a legal challenge to her nomination papers",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/f3e579097bd6a298dc549655b13d141026ce6fc9251d112a317b818ce376e044_2803.oct",
+								"isTimeSensitive": true,
+								"publisher": "The Indian Express",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/83720f41-595d-4361-b039-0efabd052ef2.jpeg",
+								"received_rank": 24,
+								"recommended_at": 1781063301592,
+								"title": "Congress Tries Moving MLAs to Karnataka – in Vain – As Meenakshi Natarajan’s Rajya Sabha Nomination Is Rejected",
+								"topic": "government",
+								"url": "https://indianexpress.com/article/political-pulse/congress-mla-karnataka-meenakshi-natarajan-rajya-sabha-madhya-pradesh-10731823/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "60f33060-8823-4441-a52d-6f5b856ad7da",
+								"scheduled_corpus_item_id": "61c92811-7a49-4e26-9d66-ec142cdd1c60",
+								"corpus_item_id": "60f33060-8823-4441-a52d-6f5b856ad7da",
+								"features": {
+									"t_society-parenting": 1
+								},
+								"excerpt": "Not very long ago, a child getting distracted in class would usually mean whispering with a friend or staring out of the window. Today, distraction often begins much earlier- with late-night...",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/846328aeb5972566bc5780b0297c506f565329caecfed0530ea9ea5b5c188a39_2339.ico",
+								"isTimeSensitive": false,
+								"publisher": "The Hans India",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/81db14ef-64e9-4539-8adf-7fafbe276e01.jpeg",
+								"received_rank": 25,
+								"recommended_at": 1781063301592,
+								"title": "How Digital Safety Is Increasingly Becoming a Learning Environment Issue, Not Just a Parenting Concern",
+								"topic": "society-parenting",
+								"url": "https://www.thehansindia.com/hans/education-careers/how-digital-safety-is-increasingly-becoming-a-learning-environment-issue-not-just-a-parenting-concern-1084468?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "f97ceb85-51d4-4ed5-864a-bd2c2235c453",
+								"scheduled_corpus_item_id": "d304c5ea-89a3-4906-bd12-3c2b13fb1948",
+								"corpus_item_id": "f97ceb85-51d4-4ed5-864a-bd2c2235c453",
+								"features": {
+									"t_travel": 1
+								},
+								"excerpt": "The announcement follows Chief Minister Rekha Gupta’s launch of the 90-day ‘Mera Bharat, Mera Yogdan’ fuel-saving campaign last month, which encouraged Delhi government employees to work from home for two days a week and use public transport wherever possible.",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "India Today",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/a04b1c1e-5d91-425c-b91d-3f51e9e6ef3f.jpeg",
+								"received_rank": 26,
+								"recommended_at": 1781063301592,
+								"title": "Delhi Govt Offers Incentive to Allow Its Employees to Travel by Metro, Bus",
+								"topic": "travel",
+								"url": "https://www.indiatoday.in/cities/delhi/story/delhi-government-travel-allowance-incentive-for-staff-using-metro-dtc-common-mobility-card-2924277-2026-06-09?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "cf35d3e2-517f-4f08-8272-52c858a62c63",
+								"scheduled_corpus_item_id": "c7835c4e-1f75-48e2-98f7-22c8a7371c91",
+								"corpus_item_id": "cf35d3e2-517f-4f08-8272-52c858a62c63",
+								"features": {
+									"t_education": 1
+								},
+								"excerpt": "Two universities from the UK and one from Australia were granted Letters of Approval (LoAs) to establish campuses in India, the Ministry of Education announced on Tuesday.",
+								"icon_src": "https://prod-images.merino.prod.webservices.mozgcp.net/favicons/2175240107aac91e899a90e649a43f944a55a5e2a7d89b2128c33c7373a99f75_2088.svg",
+								"isTimeSensitive": false,
+								"publisher": "Deccan Herald",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/4e9c9ba5-6168-46ec-88d0-cb3427e410e6.jpeg",
+								"received_rank": 27,
+								"recommended_at": 1781063301592,
+								"title": "Three Foreign Universities Get Centre’s Nod to Set up Indian Campuses",
+								"topic": "education",
+								"url": "https://www.deccanherald.com/india/three-foreign-universities-get-centres-nod-to-set-up-indian-campuses-4033214?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							}
+						],
+						"surfaceId": "NEW_TAB_EN_INTL",
+						"status": "success"
+					}
+				}
+			},
+			"loaded": true
+		},
+		"impressions": {
+			"feed": {}
+		},
+		"blocks": {},
+		"spocs": {
+			"spocs_endpoint": "https://spocs.getpocket.com/spocs",
+			"lastUpdated": 1781063301258,
+			"cacheUpdateTime": 1800000,
+			"onDemand": {
+				"enabled": false,
+				"loaded": false
+			},
+			"data": {},
+			"loaded": true,
+			"frequency_caps": [],
+			"blocked": [],
+			"placements": []
+		},
+		"experimentData": {
+			"utmSource": "pocket-newtab"
+		},
+		"showTopicSelection": false,
+		"report": {
+			"visible": false,
+			"data": {}
+		},
+		"sectionPersonalization": {},
+		"hideDescriptions": true,
+		"compactImages": false,
+		"imageGradient": false,
+		"newSponsoredLabel": false,
+		"titleLines": 3,
+		"descLines": 3,
+		"readTime": true
+	},
+	"Search": {
+		"fakeFocus": false,
+		"hide": false
+	},
+	"TimerWidget": {
+		"timerType": "focus",
+		"focus": {
+			"duration": 1500,
+			"initialDuration": 1500,
+			"startTime": null,
+			"isRunning": false
+		},
+		"break": {
+			"duration": 300,
+			"initialDuration": 300,
+			"startTime": null,
+			"isRunning": false
+		}
+	},
+	"ListsWidget": {
+		"selected": "taskList",
+		"lists": {
+			"taskList": {
+				"label": "",
+				"tasks": [],
+				"completed": []
+			}
+		}
+	},
+	"Wallpapers": {
+		"wallpaperList": [
+			{
+				"theme": "dark",
+				"title": "black-waves",
+				"schema": 1742810343093,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-black-waves",
+				"attachment": {
+					"hash": "013b5e3a6d79b4aa740c7976b6ba61a867e47de47abe1195420ec164bfb3c73f",
+					"size": 202368,
+					"filename": "black%20curve.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/18c7861f-0c9d-48d4-a98c-fb8999e331bd.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@pawel_czerwinski",
+						"string": "Pawel Czerwinski"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-black-background-UKSC-TQE7TA",
+						"string": "Unsplash"
+					}
+				},
+				"id": "0114fe5c-4401-40a9-b8a4-313580aeaa19",
+				"last_modified": 1743101895103,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/18c7861f-0c9d-48d4-a98c-fb8999e331bd.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "blue",
+				"schema": 1718643233937,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-blue",
+				"solid_color": "#76C1FF",
+				"id": "02c24a73-67fd-4459-b77a-6550c365d8ee",
+				"last_modified": 1718647622963,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "abstract-blue",
+				"schema": 1718906348500,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-blue",
+				"attachment": {
+					"hash": "24d6733f3ff1aa1b0b23df697b3527d9d511964cdb30620184cf1bf6484f7d62",
+					"size": 182925,
+					"filename": "abstract-blue.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/e1108381-5c19-4cb4-a630-69f9e45503fb.avif",
+					"mimetype": "image/avif"
+				},
+				"id": "081af855-daf4-4d11-9b43-b690e20acc1c",
+				"last_modified": 1718906679999,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/e1108381-5c19-4cb4-a630-69f9e45503fb.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-green",
+				"schema": 1718643966390,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-light-green",
+				"solid_color": "#DAE8E0",
+				"id": "13af9c00-685a-41a3-8b35-80936ccc6961",
+				"last_modified": 1718647622955,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "green",
+				"schema": 1718644038276,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-green",
+				"solid_color": "#A8DF8E",
+				"id": "18fd6f2c-0b3e-4b17-af01-6ad9d84eeee2",
+				"last_modified": 1718647622953,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 110,
+				"theme": "dark",
+				"title": "firefox-d-dark",
+				"schema": 1780605309732,
+				"category": "firefox",
+				"attachment": {
+					"hash": "ffa31ae925ad95a749d6096745ea6af4f7cd58b0646b6c94777ac8a0a25722a9",
+					"size": 25117,
+					"filename": "desktop-wallpaper-d-dark-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/9f4e8a01-0d13-4c40-a005-3c119833a33f.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "bottom right",
+				"id": "1a0b388c-db2c-4f86-b953-0e5302573258",
+				"last_modified": 1780931540797,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/9f4e8a01-0d13-4c40-a005-3c119833a33f.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "abstract-green",
+				"schema": 1718875716751,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-green",
+				"attachment": {
+					"hash": "0cdfae1997d508d8ae25a3f4d0169b38b31e317e588a971008134db2327ab246",
+					"size": 68945,
+					"filename": "abstract-green.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/13495d0e-f975-4218-b5f0-c841c69ce2e5.avif",
+					"mimetype": "image/avif"
+				},
+				"id": "1bbf4d6a-1720-4462-a471-8ca90cb8cffa",
+				"last_modified": 1718906680010,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/13495d0e-f975-4218-b5f0-c841c69ce2e5.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-sky",
+				"schema": 1718637445591,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-dark-sky",
+				"attachment": {
+					"hash": "6ab2a71c1d5866c10f6c8bb555b019ed6127a48112e410694bedf6fe8d5cdab9",
+					"size": 461323,
+					"filename": "dark-sky.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/e94b1e49-c518-40d6-98e3-dffab6cc370d.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@felix_mittermeier",
+						"string": "Felix Mittermeier"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/lightning-strike-under-cloudy-sky-WLGHjbC0Cq4",
+						"string": "Unsplash"
+					}
+				},
+				"id": "1d182cca-5359-4126-a8c4-e5dc868fc21e",
+				"last_modified": 1718647622999,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/e94b1e49-c518-40d6-98e3-dffab6cc370d.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 70,
+				"theme": "dark",
+				"title": "firefox-b",
+				"schema": 1780605367971,
+				"category": "firefox",
+				"attachment": {
+					"hash": "0483fd7bb1054d61301e9fcb2752009a6466f5213933f72dddd66ff909e239a2",
+					"size": 286845,
+					"filename": "desktop-wallpaper-b-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/6f7e2155-df50-4917-81fd-9c6f16e14965.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "center right",
+				"id": "1d43f5a1-64bd-4ad4-b825-88a89878662f",
+				"last_modified": 1780931540789,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/6f7e2155-df50-4917-81fd-9c6f16e14965.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "starry-canyon",
+				"schema": 1744046191375,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-starry-canyon",
+				"attachment": {
+					"hash": "394babc1cfd55065c84720869214f50ba39376c1d03eedc0d53327e252825e96",
+					"size": 290368,
+					"filename": "blue%20starry%20night.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/7d98c7ab-274a-411d-95e4-84afd4e6203c.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@markbasarabvisuals",
+						"string": "Mark Basarab"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/blue-starry-night-1OtUkD_8svc",
+						"string": "Unsplash"
+					}
+				},
+				"id": "2437199a-03d7-455b-a9ab-96b14c5b862d",
+				"last_modified": 1744052577014,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/7d98c7ab-274a-411d-95e4-84afd4e6203c.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 60,
+				"theme": "light",
+				"title": "firefox-a-light",
+				"schema": 1780605372022,
+				"category": "firefox",
+				"attachment": {
+					"hash": "01be7f29c851b15e4e5892e0b3b6539e1ac5d12f352119c0c054bafd9bf291b0",
+					"size": 18870,
+					"filename": "desktop-wallpaper-a-light-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/ddf2cbca-daef-4702-808b-131891b326dd.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "top right",
+				"id": "25516fbc-54f6-4f7d-9b12-0188844109b4",
+				"last_modified": 1780931540821,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/ddf2cbca-daef-4702-808b-131891b326dd.svg",
+				"thumbnail": null
+			},
+			{
+				"order": 20,
+				"theme": "light",
+				"title": "firefox-bold",
+				"schema": 1780605393844,
+				"category": "firefox",
+				"attachment": {
+					"hash": "0e9e5554a18b4acc557efa408a8227ea8197100503b34c7713d8326bec9fc661",
+					"size": 152080,
+					"filename": "wallpaperbold.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/0fdf6f5d-8b70-473e-a0cd-50b4dbf87a4b.avif",
+					"mimetype": "image/avif"
+				},
+				"background_position": "center right",
+				"id": "25ac8c70-e0b6-4267-a7fc-c05ddeefbb11",
+				"last_modified": 1780931540802,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/0fdf6f5d-8b70-473e-a0cd-50b4dbf87a4b.avif",
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "purple-green",
+				"schema": 1741985417348,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-purple-green",
+				"attachment": {
+					"hash": "3d9362a5a49aa9591a8892ef719207877df244503597a47a3c2b1d3f95beab6d",
+					"size": 237720,
+					"filename": "gradient%20purple%20blue.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/31dd47f1-a979-42a0-8351-33c2bb0b35cf.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@fakurian",
+						"string": "Milad Fakurian"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/purple-and-green-light-gradient-iFu2HILEng8",
+						"string": "Unsplash"
+					}
+				},
+				"id": "27c0d230-787e-4f98-bb9d-11e9994e4937",
+				"last_modified": 1742232562513,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/31dd47f1-a979-42a0-8351-33c2bb0b35cf.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "eclipse-time-lapse",
+				"schema": 1744045738328,
+				"category": "celestial",
+				"fluent_id": "newtab-wallpaper-celestial-eclipse-time-lapse",
+				"attachment": {
+					"hash": "fc6235317973afa7b3f34b91e79525ec7716d54faf6c558ab226e5c982d8cd68",
+					"size": 207752,
+					"filename": "lunar%20eclipse.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/55b678ff-15c3-49d5-bdbc-40f8413cfb8a.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@farzadme",
+						"string": "Farzad Mohsenvand"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/lunar-eclipse-illustration-TbuescuqMjA",
+						"string": "Unsplash"
+					}
+				},
+				"id": "2868b784-19d5-4f9b-9f77-047917484b19",
+				"last_modified": 1744046191277,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/55b678ff-15c3-49d5-bdbc-40f8413cfb8a.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-blue",
+				"schema": 1718644294471,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-dark-blue",
+				"solid_color": "#031A3E",
+				"id": "289ec57a-9875-450e-b0cf-46436d75c11f",
+				"last_modified": 1718647622934,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 150,
+				"theme": "light",
+				"title": "firefox-g-light",
+				"schema": 1780605298862,
+				"category": "firefox",
+				"attachment": {
+					"hash": "e8dbbbd65fef02542c2e404efa3779d479052c9193cd5dfb6e4025df36720658",
+					"size": 9519,
+					"filename": "desktop-wallpaper-g-light-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/66cdcc52-7916-4bdd-94be-dc382261ef66.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "bottom left",
+				"id": "2b1b54e2-19e7-4846-9d5b-ebbede82747b",
+				"last_modified": 1780931540799,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/66cdcc52-7916-4bdd-94be-dc382261ef66.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-purple",
+				"schema": 1718644320019,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-dark-purple",
+				"solid_color": "#450A54",
+				"id": "2bb4d4d4-ed76-450a-805c-e4d4af19f215",
+				"last_modified": 1718647622932,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "firefox-f",
+				"schema": 1767652115526,
+				"category": "firefox",
+				"attachment": {
+					"hash": "07e565c12279637b52212d1cf0d4f23039e743e6623896f7e72bc1e6f05be974",
+					"size": 6463,
+					"filename": "desktop-wallpaper-f-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/9b9d40c7-a3bf-4058-836a-2ce378e8daf5.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "bottom center",
+				"id": "2bf99683-cde8-438b-9f8e-a1222dc7f59c",
+				"last_modified": 1767716652288,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/9b9d40c7-a3bf-4058-836a-2ce378e8daf5.svg",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-mountain",
+				"schema": 1718637174316,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-dark-mountain",
+				"attachment": {
+					"hash": "f5933a35945f5103ff98892f45ce03c59b2c3c1be35455faf45b10355492fd95",
+					"size": 308468,
+					"filename": "dark-mountain.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/af6073d2-cbb2-4e28-b642-3327d14808b2.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@heytowner",
+						"string": "John Towner"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/aerial-photo-of-brown-moutains-JgOeRuGD_Y4",
+						"string": "Unsplash"
+					}
+				},
+				"id": "2ccb7af0-28fc-48e6-9dbe-a1da930f7344",
+				"last_modified": 1718647623004,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/af6073d2-cbb2-4e28-b642-3327d14808b2.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 160,
+				"theme": "dark",
+				"title": "firefox-e",
+				"schema": 1780605352280,
+				"category": "firefox",
+				"attachment": {
+					"hash": "fe1cb48a30da9b05ba14b550918f708953ee6e44fa5a878bcbc5d3d7963176ad",
+					"size": 4567,
+					"filename": "desktop-wallpaper-e-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/0b039df1-971b-445a-84f6-6a15da08940e.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "bottom center",
+				"id": "2e468f89-ac6a-474f-a789-5de0be601887",
+				"last_modified": 1780931540786,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/0b039df1-971b-445a-84f6-6a15da08940e.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-green",
+				"schema": 1718644346535,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-dark-green",
+				"solid_color": "#19310D",
+				"id": "35f8a180-8579-461d-be72-3d5d889dba62",
+				"last_modified": 1718647622929,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 30,
+				"theme": "dark",
+				"title": "firefox-desert-dark",
+				"schema": 1780605383845,
+				"category": "firefox",
+				"attachment": {
+					"hash": "bf9d8585696d53674a2792846b77114a24f27148b94b3c9bb25a82a2ce31939f",
+					"size": 80860,
+					"filename": "wallpaper-landscape1-kit-desert-dark.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/2c387cda-3d68-4a45-8fd7-41aa4f7c9d2a.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "bottom right",
+				"id": "36d49fb5-9fd4-4fa9-9504-2dd0b137d285",
+				"last_modified": 1780931540816,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/2c387cda-3d68-4a45-8fd7-41aa4f7c9d2a.svg",
+				"thumbnail": null
+			},
+			{
+				"order": 100,
+				"theme": "light",
+				"title": "firefox-c",
+				"schema": 1780605419579,
+				"category": "firefox",
+				"attachment": {
+					"hash": "054a4389ea9087583091de88a5aa45740a3ef067667a963c587208648df87176",
+					"size": 12260,
+					"filename": "desktop-wallpaper-c-light-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/f633134b-dc81-4b54-a8c0-61681e36c56e.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "top left",
+				"id": "429c288c-8d92-4baa-aefb-a04719882454",
+				"last_modified": 1780931540784,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/f633134b-dc81-4b54-a8c0-61681e36c56e.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "red",
+				"schema": 1718644265416,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-red",
+				"solid_color": "#9D242D",
+				"id": "42c4e7e1-c108-45d1-bc5a-4aa0031e9a3e",
+				"last_modified": 1718647622937,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-panda",
+				"schema": 1767652132609,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-dark-panda",
+				"attachment": {
+					"hash": "359ec1d08b10aec1ea6d5cb50ddb0ccbd7660301407ee2eb602cf877b1ab857a",
+					"size": 391823,
+					"filename": "dark-panda.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/6b8eb3cf-f232-4c7b-a179-afd174555134.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@willrust",
+						"string": "Will Rust"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/a-red-panda-yawns-in-a-tree-ERm7haDBW8k",
+						"string": "Unsplash"
+					}
+				},
+				"background_position": "center left",
+				"id": "4374cca0-fd79-4626-b55f-ccbe1eb13e2f",
+				"last_modified": 1767716652298,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/6b8eb3cf-f232-4c7b-a179-afd174555134.avif",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 50,
+				"theme": "dark",
+				"title": "firefox-a",
+				"schema": 1780605380072,
+				"category": "firefox",
+				"attachment": {
+					"hash": "dfdeb8a64fc3a5c9d160472bc10467acc3e3ffba51da05c7b222a1315dd8a1f4",
+					"size": 19020,
+					"filename": "desktop-wallpaper-a-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/e08c3e8c-4bda-48e4-8f36-a1d203f46536.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "top right",
+				"id": "451090be-cdf1-49fc-b1f3-bd2f3b4ac34d",
+				"last_modified": 1780931540794,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/e08c3e8c-4bda-48e4-8f36-a1d203f46536.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "orange",
+				"schema": 1718644150837,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-orange",
+				"solid_color": "#FEBE5E",
+				"id": "47a48447-d3e8-4711-a74e-33dcbd64c889",
+				"last_modified": 1718647622945,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "beige",
+				"schema": 1718644062923,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-beige",
+				"solid_color": "#EDD5B8",
+				"id": "59bd06d3-fa74-4059-ada2-046d48b71285",
+				"last_modified": 1718647622950,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "abstract-blue-purple",
+				"schema": 1718906311906,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-blue-purple",
+				"attachment": {
+					"hash": "7f80fd687288944a9e90b2b4d324a3e8b33e1575b9dbf21f953b06da26b7cac4",
+					"size": 26236,
+					"filename": "abstract-noodles.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/becfadf4-4c2d-4fad-bbbc-b060d12277e5.avif",
+					"mimetype": "image/avif"
+				},
+				"id": "604378cd-ff54-4219-bed3-137889283c5e",
+				"last_modified": 1718906680002,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/becfadf4-4c2d-4fad-bbbc-b060d12277e5.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 120,
+				"theme": "light",
+				"title": "firefox-d",
+				"schema": 1780605306030,
+				"category": "firefox",
+				"attachment": {
+					"hash": "74988ebbc20bbc957f9b082793fea4f667e307aea3e873ba01a4f094e26e8452",
+					"size": 26913,
+					"filename": "desktop-wallpaper-d-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/3640c0ff-19a2-4f7b-a06a-fdc2232ddd4a.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "bottom right",
+				"id": "62aa72d9-b9f3-4f29-88f5-5120ee004e7c",
+				"last_modified": 1780931540791,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/3640c0ff-19a2-4f7b-a06a-fdc2232ddd4a.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-pink",
+				"schema": 1718644236363,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-light-pink",
+				"solid_color": "#F4DBE9",
+				"id": "6ab3849e-2e09-4751-9620-1e815e0a0c03",
+				"last_modified": 1718647622940,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-blue",
+				"schema": 1718643826574,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-light-blue",
+				"solid_color": "#D4E7F6",
+				"id": "6beb382b-183d-428b-9b0e-c2f213d0c245",
+				"last_modified": 1718647622960,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "lunar-eclipse",
+				"schema": 1744045768465,
+				"category": "celestial",
+				"fluent_id": "newtab-wallpaper-celestial-lunar-eclipse",
+				"attachment": {
+					"hash": "3fa57c2d377a78cdc95ec097a4a4bc49fb126e7d6544c53b765410692d10843e",
+					"size": 527364,
+					"filename": "moon%20eclipse.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/7fd1f326-58cf-4b5c-9737-e68a8c44dc51.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@sarahleejs",
+						"string": "Jongsun Lee"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/moon-eclipse-F-pSZO_jeE8",
+						"string": "Unsplash"
+					}
+				},
+				"id": "6c40ffd3-b8e3-48a2-a0a0-53517aa37557",
+				"last_modified": 1744046191280,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/7fd1f326-58cf-4b5c-9737-e68a8c44dc51.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "hot-air-balloons",
+				"schema": 1767652359090,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-hot-air-balloons",
+				"attachment": {
+					"hash": "e95169a269ebae69c46b7202a3438903f7baf5485a878e13468ad0dc07414271",
+					"size": 297339,
+					"filename": "hot%20air%20ballons.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/ade94d3a-9a02-4b30-848f-638725a05180.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@sadswim",
+						"string": "ian dooley"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/assorted-color-hot-air-balloons-during-daytime-DuBNA1QMpPA",
+						"string": "Unsplash"
+					}
+				},
+				"background_position": "bottom center",
+				"id": "6c76fca3-3b93-41f1-b7f6-c863efcd3e91",
+				"last_modified": 1767716652275,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/ade94d3a-9a02-4b30-848f-638725a05180.avif",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-panda",
+				"schema": 1767652165361,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-light-red-panda",
+				"attachment": {
+					"hash": "f9a34f02573401aea9366a9e97a4cdc92f925ad6ac8d56d0bedfaf0dff9e86b1",
+					"size": 531549,
+					"filename": "light-panda.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/dfd3762e-f77d-4b6e-ac75-32eb2549ef40.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@_melsayed",
+						"string": "Mohamed Elsayed"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/red-panda-on-snow-covered-ground-during-daytime-DWpR-BpKlw0",
+						"string": "Unsplash"
+					}
+				},
+				"background_position": "center left",
+				"id": "74260419-d829-42ef-bb9f-4d93be63472a",
+				"last_modified": 1767716652295,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/dfd3762e-f77d-4b6e-ac75-32eb2549ef40.avif",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "black-hole",
+				"schema": 1744045732063,
+				"category": "celestial",
+				"fluent_id": "newtab-wallpaper-celestial-black-hole",
+				"attachment": {
+					"hash": "c6bcb286c3a289c21e9fae4602f8f9defc68b7c9f4888a4b7f0c9be6943826d7",
+					"size": 324019,
+					"filename": "black%20hole%20galaxy.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/9fa5c4e0-5f22-419e-b2eb-a3494520f5f2.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@gferla",
+						"string": "Guillermo Ferla"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/black-hole-galaxy-illustration-Oze6U2m1oYU",
+						"string": "Unsplash"
+					}
+				},
+				"id": "7622072d-a734-4df7-a467-cde719b60875",
+				"last_modified": 1744046191285,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/9fa5c4e0-5f22-419e-b2eb-a3494520f5f2.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-fox-anniversary",
+				"schema": 1767652175332,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-light-fox-anniversary",
+				"attachment": {
+					"hash": "649c272fed6c4ba3d15c5179efc85a1c528d39a074259386cf91be89ea2f67f3",
+					"size": 140270,
+					"filename": "light-fox-anniversary-v2.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/a5a041de-9275-4eb5-8f21-a0171c82d388.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@sr_kike_",
+						"string": "Luis Enrique Ibarra"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/brown-and-white-fox-on-green-grass-field-during-daytime-SLOm_cfWTT4",
+						"string": "Unsplash"
+					}
+				},
+				"background_position": "center left",
+				"id": "77bf5044-7821-4125-b555-10f71af37fd4",
+				"last_modified": 1767716652304,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/a5a041de-9275-4eb5-8f21-a0171c82d388.avif",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "blue-flowers",
+				"schema": 1744047286143,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-blue-flowers",
+				"attachment": {
+					"hash": "4f20e391651c537e09c730c13c8a88408ade7bfc04e134987965718a491dd705",
+					"size": 214442,
+					"filename": "flowers.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/f5c362af-16df-488d-a8b2-bf8cf29d1c63.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@sorasagano",
+						"string": "Sora Sagano"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/closeup-photography-of-blue-petaled-flowers-on-bloom-F6ZzivdSQ5k",
+						"string": "Unsplash"
+					}
+				},
+				"id": "785549a0-c1c0-488b-9cc2-f7a18f3ba204",
+				"last_modified": 1744052577022,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/f5c362af-16df-488d-a8b2-bf8cf29d1c63.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "brown",
+				"schema": 1718644381622,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-brown",
+				"solid_color": "#401F00",
+				"id": "7a88dafb-3a82-4346-b34c-0b7d9232f497",
+				"last_modified": 1718647622926,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-fox-anniversary",
+				"schema": 1767652222492,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-dark-fox-anniversary",
+				"attachment": {
+					"hash": "eeb9526e6bcdb29b6fd5b59273d1d48ab99c4aee3d9e72584bb9eee6790e2218",
+					"size": 291301,
+					"filename": "dark-fox-anniversary-v2.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/d8b71c77-9985-41d2-b98e-51bebc60e595.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@obkim",
+						"string": "Qijin Xu"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/brown-and-white-fox-fJyO0eo6_aI",
+						"string": "Unsplash"
+					}
+				},
+				"background_position": "top left",
+				"id": "7e6ab485-8f0d-463f-8f40-1bd77a82e034",
+				"last_modified": 1767716652308,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/d8b71c77-9985-41d2-b98e-51bebc60e595.avif",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-landscape",
+				"schema": 1718638214844,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-light-landscape",
+				"attachment": {
+					"hash": "e03ad82c9a5c6da8873cbdd21a5186a61c2eab9fe582f68e8da84cbb79b97885",
+					"size": 223179,
+					"filename": "light-landscape.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/d9289c5b-8c78-4b27-b5d8-afe7285ce7d1.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@caroliniecavalli",
+						"string": "Carolinie Cavalli"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/birds-eye-view-photography-of-mountain-Qw3w0oBH63s",
+						"string": "Unsplash"
+					}
+				},
+				"id": "8039d4b1-18c9-4a7f-9ce7-9737b224d565",
+				"last_modified": 1718647622990,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/d9289c5b-8c78-4b27-b5d8-afe7285ce7d1.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 7,
+				"theme": "dark",
+				"title": "wcw-b",
+				"schema": 1780930862283,
+				"category": "firefox",
+				"attachment": {
+					"hash": "d82978654e2b3fc1a11112d26e1688bac866c1873cad1f91cbffb277227bf999",
+					"size": 112355,
+					"filename": "wallpaper-worldcup-B-desktop-dark.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/20260608150114--82d1fa4a-ca0f-4f97-9a35-efcefb3e368d--755165e9-cf93-46bf-aee2-e75f0b49daa9.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "top right",
+				"id": "82d1fa4a-ca0f-4f97-9a35-efcefb3e368d",
+				"last_modified": 1780931540824,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/20260608150114--82d1fa4a-ca0f-4f97-9a35-efcefb3e368d--755165e9-cf93-46bf-aee2-e75f0b49daa9.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-purple",
+				"schema": 1718643868872,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-light-purple",
+				"solid_color": "#D3A3F3",
+				"id": "840007a0-7989-4a1c-a2a5-3fc422b9570d",
+				"last_modified": 1718647622958,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 90,
+				"theme": "dark",
+				"title": "firefox-c-dark",
+				"schema": 1780605354633,
+				"category": "firefox",
+				"attachment": {
+					"hash": "600b8536a7ff982ee251a29ce1c4548b6ac1a6f5ce1dd4e0e628a2d24cf924e7",
+					"size": 12257,
+					"filename": "desktop-wallpaper-c-dark-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/f86b89b8-1e93-43a7-844a-8718462eb8cc.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "top left",
+				"id": "8611e834-7285-4b7b-8d56-06eab6a0a227",
+				"last_modified": 1780931540810,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/f86b89b8-1e93-43a7-844a-8718462eb8cc.svg",
+				"thumbnail": null
+			},
+			{
+				"order": 8,
+				"theme": "light",
+				"title": "wcw-a",
+				"schema": 1780605617152,
+				"category": "firefox",
+				"attachment": {
+					"hash": "57c307a554ce710ac9f611addb5f8398eb030fef86bd9b573afd339a180bd386",
+					"size": 398329,
+					"filename": "wallpaper-worldcup-A-desktop-light.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/20260604203925--89ce089b-b568-4051-8c4c-0d2a3d1e63dc--f290b6da-1a8c-4a51-bd90-8e7abb9bf18e.avif",
+					"mimetype": "image/avif"
+				},
+				"background_position": "top right",
+				"id": "89ce089b-b568-4051-8c4c-0d2a3d1e63dc",
+				"last_modified": 1780931540828,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/20260604203925--89ce089b-b568-4051-8c4c-0d2a3d1e63dc--f290b6da-1a8c-4a51-bd90-8e7abb9bf18e.avif",
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "white-curves",
+				"schema": 1741985132349,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-white-curves",
+				"attachment": {
+					"hash": "5ba6bb88912ce34b132b6809a25682d2d1cccdae1d877642d312e1644b86daa5",
+					"size": 319578,
+					"filename": "white%20curve.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/ea29bb39-223f-4c49-9362-b7caf75313af.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@vackground",
+						"string": "vackground.com"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/an-abstract-white-background-with-a-curved-curve-0F2pC8_DwvM",
+						"string": "Unsplash"
+					}
+				},
+				"id": "8f3f9010-0e47-4924-88f3-342f73cfbbc3",
+				"last_modified": 1742232562516,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/ea29bb39-223f-4c49-9362-b7caf75313af.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-color",
+				"schema": 1721056774979,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-light-color",
+				"attachment": {
+					"hash": "cd28bc282ba8dda5f6660389eb2a7ba66a57691504de2eba3405ec20eeddd5a0",
+					"size": 288837,
+					"filename": "light-color.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/a205885e-194a-41f9-ae47-e7da66a74041.avif",
+					"mimetype": "image/avif"
+				},
+				"id": "8f896365-c4e8-497a-b8c1-c5033e4a7456",
+				"last_modified": 1721068497119,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/a205885e-194a-41f9-ae47-e7da66a74041.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "abstract-purple",
+				"schema": 1718906291053,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-purple",
+				"attachment": {
+					"hash": "96fbb04dd5494fb8383541289d29c22ac08dcdee242a104a310f3526b902d8fd",
+					"size": 90925,
+					"filename": "abstract-purple.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/6bf5c4ac-f55b-4de3-bbf5-1b0f2f56d488.avif",
+					"mimetype": "image/avif"
+				},
+				"id": "92c5a286-da38-4135-ad41-6a3d659e3563",
+				"last_modified": 1718906680006,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/6bf5c4ac-f55b-4de3-bbf5-1b0f2f56d488.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "sand-dunes",
+				"schema": 1744047082520,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-sand-dunes",
+				"attachment": {
+					"hash": "27f42ef7095512570ac91ad165478ecb09d7343fcba161f1ed83d2edd767b547",
+					"size": 354178,
+					"filename": "white%20sand.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/7dcbd2c8-8982-4108-b044-fae72b46e97f.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@wildhoney",
+						"string": "John Fowler"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/white-sand-RsRTIofe0HE",
+						"string": "Unsplash"
+					}
+				},
+				"id": "936f5914-d192-4f87-8481-c3e74e8adb5d",
+				"last_modified": 1744052577017,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/7dcbd2c8-8982-4108-b044-fae72b46e97f.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 130,
+				"theme": "dark",
+				"title": "firefox-g-dark",
+				"schema": 1780605302700,
+				"category": "firefox",
+				"attachment": {
+					"hash": "e04003fa18aeca660ec8eeeedd9cf71653bdafc787c5aa5c7420b5abf8358c61",
+					"size": 9519,
+					"filename": "desktop-wallpaper-g-dark-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/5cd10c63-472c-48e3-800e-d75f5168328a.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "bottom left",
+				"id": "94e8a3ce-1faf-4aa1-a52e-7e15c07ff627",
+				"last_modified": 1780931540813,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/5cd10c63-472c-48e3-800e-d75f5168328a.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-mountain",
+				"schema": 1718638685878,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-light-mountain",
+				"attachment": {
+					"hash": "f9fdf49580f9221ba2583d0a818d60ae79b9fd50246ef36798a264e6645b6709",
+					"size": 541196,
+					"filename": "light-mountain.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/5344443f-f427-4029-bc6b-68bc22f83355.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@daesign",
+						"string": "Sead Dedić"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/mountain-covered-with-snow-under-white-clouds-si8OYpuLVBY",
+						"string": "Unsplash"
+					}
+				},
+				"id": "98d063e5-1481-4df2-abed-e22e86b24e98",
+				"last_modified": 1718647622988,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/5344443f-f427-4029-bc6b-68bc22f83355.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "yellow",
+				"schema": 1718644107243,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-yellow",
+				"solid_color": "#FFF7B2",
+				"id": "9b0e2e3c-bf01-4e06-b051-3b439ff32592",
+				"last_modified": 1718647622947,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-beach",
+				"schema": 1718636331169,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-dark-city",
+				"attachment": {
+					"hash": "7272b542d0b28513daa9c1bdb27ae09d606c189d1c144bc6d5b550b5020c67de",
+					"size": 713257,
+					"filename": "dark-beach.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/966b18ad-3733-41c4-92f6-c89cdf1381d0.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@yespanioly",
+						"string": "Yousef Espanioly"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/seashore-DA_tplYgTow",
+						"string": "Unsplash"
+					}
+				},
+				"id": "a01be688-31cf-4f68-ac3e-e2cec09cb15a",
+				"last_modified": 1718647623009,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/966b18ad-3733-41c4-92f6-c89cdf1381d0.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "blue-purple",
+				"schema": 1756865736197,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-blue-purple",
+				"attachment": {
+					"hash": "2ce4d2b293611d478a57398e982e791c2ef6a628eb02c7ab11e47d8a001dfd02",
+					"size": 309538,
+					"filename": "wavy%20shapes.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/036ac885-33cb-41db-bcbb-52dd49254a12.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@martz90",
+						"string": "Martin Martz"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/a-blue-and-purple-background-with-wavy-shapes-1hg6NpO0kIk",
+						"string": "Unsplash"
+					}
+				},
+				"id": "b33cf5ec-52c4-4220-be05-1a3d4c998443",
+				"last_modified": 1762459339471,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/036ac885-33cb-41db-bcbb-52dd49254a12.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 9,
+				"theme": "light",
+				"title": "wcw-c",
+				"schema": 1780617609700,
+				"category": "firefox",
+				"attachment": {
+					"hash": "f0a849a37ed6a89fc1856bb7a5b1f3c408545504c21ad63d17ad66e785a53d90",
+					"size": 59965,
+					"filename": "wallpaper-worldcup-C-desktop.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/20260608150101--b8acfb08-6b49-48b3-9ae3-3564bb4d8402--d9f26a1a-db0d-4fe1-a566-76c94f1ecf94.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "top right",
+				"id": "b8acfb08-6b49-48b3-9ae3-3564bb4d8402",
+				"last_modified": 1780931540831,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/20260608150101--b8acfb08-6b49-48b3-9ae3-3564bb4d8402--d9f26a1a-db0d-4fe1-a566-76c94f1ecf94.svg",
+				"thumbnail": null
+			},
+			{
+				"order": 10,
+				"theme": "light",
+				"title": "firefox-orange",
+				"schema": 1780605446111,
+				"category": "firefox",
+				"attachment": {
+					"hash": "27eb5dbe3d52af1b09a7af87fd1cbde9dc550ab1de2736730d02737c482bd049",
+					"size": 10340,
+					"filename": "simplykit.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/e24afb3d-a1f1-4b9f-9a57-940f5ef7261c.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "bottom left",
+				"id": "c01058f4-5b6c-4ac4-9708-54d5bee8f450",
+				"last_modified": 1780931540818,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/e24afb3d-a1f1-4b9f-9a57-940f5ef7261c.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "palm-trees",
+				"schema": 1744047197627,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-palm-trees",
+				"attachment": {
+					"hash": "5efec5a43ee0e3816cda1f35edb4e5c82f3ae8a554cb99ba13fc578fa45b3a23",
+					"size": 440641,
+					"filename": "palm%20trees.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/32c50b87-9f4b-46cf-a467-f4aa768a1687.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@soyprome",
+						"string": "Prometey Sánchez Noskov"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/silhouette-of-coconut-palm-trees-during-golden-hour-c6M7AoevSXE",
+						"string": "Unsplash"
+					}
+				},
+				"id": "c28c67eb-4cd1-4775-8770-e0650015d19a",
+				"last_modified": 1744052577019,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/32c50b87-9f4b-46cf-a467-f4aa768a1687.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-sky",
+				"schema": 1718906680116,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-light-sky",
+				"attachment": {
+					"hash": "40a84002cfaf92fd38300e3987146f7b2ec3f5255e0427afbd30a52d7830c0e8",
+					"size": 100634,
+					"filename": "light-sky.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/45ecab20-ffb9-47b4-94ff-07a5f8b9f53f.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@frostroomhead",
+						"string": "Rodion Kutsaiev"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/cloudy-sky-8P-uQaTd8rw",
+						"string": "Unsplash"
+					}
+				},
+				"id": "c4033968-1a5e-4d8b-8961-994e2214db5d",
+				"last_modified": 1721056774861,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/45ecab20-ffb9-47b4-94ff-07a5f8b9f53f.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "gradient-orange",
+				"schema": 1718906280424,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-gradient-orange",
+				"attachment": {
+					"hash": "d99c7953bf5fd96fc9778cc6c663063aa7521e32db3d461efadb397be71b745f",
+					"size": 348323,
+					"filename": "gradient-orange.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/bd424c86-6366-4f2b-b8dc-74d21439c1fb.avif",
+					"mimetype": "image/avif"
+				},
+				"id": "d01275ae-cd01-42f1-9ccf-41734e939ee3",
+				"last_modified": 1718906680008,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/bd424c86-6366-4f2b-b8dc-74d21439c1fb.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-color",
+				"schema": 1721057236130,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-dark-color",
+				"attachment": {
+					"hash": "c433865edcc1eae2911f30caa95783adfe5642ec24e8bd41fcfc661276f93752",
+					"size": 206755,
+					"filename": "dark-color.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/d357925c-b9cd-417e-8731-14272f28f556.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@martz90",
+						"string": "Martin Martz"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-blurry-background-uuNCR2NpiNE",
+						"string": "Unsplash"
+					}
+				},
+				"id": "d4d8de2b-a32f-400d-83cc-ab136c197e7c",
+				"last_modified": 1721068497117,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/d357925c-b9cd-417e-8731-14272f28f556.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 40,
+				"theme": "light",
+				"title": "firefox-desert-light",
+				"schema": 1780605389368,
+				"category": "firefox",
+				"attachment": {
+					"hash": "69f6bbc929f0dc9009c27d01b8274f450bacc2bc3ce59757525df791e3e6d395",
+					"size": 32801,
+					"filename": "wallpaper-landscape1-kit-desert-light.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/e8b55fa2-4445-46e6-b09a-2d9d7a42e559.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "center left",
+				"id": "dd9512ea-ea90-4d7b-9571-ab8fa3d52d51",
+				"last_modified": 1780931540805,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/e8b55fa2-4445-46e6-b09a-2d9d7a42e559.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "suspension-bridge",
+				"schema": 1744047008604,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-suspension-bridge",
+				"attachment": {
+					"hash": "ea3dafc1e5cb5b8b81b487b801b34fe3b1fd19d722982b06b9aa95f4b01f2f72",
+					"size": 258311,
+					"filename": "bridge.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/c1130d05-bb6b-448d-bc66-96df1eb088bb.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@andersjilden",
+						"string": "Anders Jildén"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/grey-full-suspension-bridge-photography-during-daytime-AkUR27wtaxs",
+						"string": "Unsplash"
+					}
+				},
+				"id": "de57da1c-94fb-4275-905a-b3bbd1f0f8a5",
+				"last_modified": 1744052577011,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/c1130d05-bb6b-448d-bc66-96df1eb088bb.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "pink",
+				"schema": 1718644200528,
+				"category": "solid-colors",
+				"fluent_id": "newtab-wallpaper-pink",
+				"solid_color": "#FA87CC",
+				"id": "e3a76f3b-25ff-4285-b935-63de46bdd711",
+				"last_modified": 1718647622942,
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"order": 80,
+				"theme": "light",
+				"title": "firefox-b-light",
+				"schema": 1780605363654,
+				"category": "firefox",
+				"attachment": {
+					"hash": "7d10290ee82faf129c7524b80db95653391495a833945c4ea70e5947960b713d",
+					"size": 286854,
+					"filename": "desktop-wallpaper-b-light-1920x1080.svg",
+					"location": "main-workspace/newtab-wallpapers-v2/b283ca51-354c-476f-9ee8-82f5a9ced0e2.svg",
+					"mimetype": "image/svg+xml"
+				},
+				"background_position": "center right",
+				"id": "e62aae2f-2f52-44a9-a5c5-ca68181185be",
+				"last_modified": 1780931540807,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/b283ca51-354c-476f-9ee8-82f5a9ced0e2.svg",
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "starry-sky",
+				"schema": 1744045755270,
+				"category": "celestial",
+				"fluent_id": "newtab-wallpaper-celestial-starry-sky",
+				"attachment": {
+					"hash": "438c81ca6545f7a76880b9036aff9732e0a9f234d5859e12213029485ce02bdd",
+					"size": 404969,
+					"filename": "stary%20sky.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/43793431-0f4a-473b-b346-7c30df84af10.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@aperturevintage",
+						"string": "Aperture Vintage"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/starry-sky-Z6EpCdMcoUU",
+						"string": "Unsplash"
+					}
+				},
+				"id": "eadb40b9-7d96-4173-994e-ecdb7aade866",
+				"last_modified": 1744046191283,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/43793431-0f4a-473b-b346-7c30df84af10.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "light-beach",
+				"schema": 1718637553213,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-light-beach",
+				"attachment": {
+					"hash": "ad65944319e9bb3fa4261e93d465cc51be35873608dfa71d46fe734ae4517c2a",
+					"size": 465893,
+					"filename": "light-beach.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/56a7f3ae-70cc-45f2-82ec-1d39acdd3b8d.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@oulashin",
+						"string": "Sean Oulashin"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/seashore-during-golden-hour-KMn4VEeEPR8",
+						"string": "Unsplash"
+					}
+				},
+				"id": "edc18c37-9d75-4cca-a854-5bcab5275407",
+				"last_modified": 1718647622996,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/56a7f3ae-70cc-45f2-82ec-1d39acdd3b8d.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "earth-night",
+				"schema": 1744045775887,
+				"category": "celestial",
+				"fluent_id": "newtab-wallpaper-celestial-earth-night",
+				"attachment": {
+					"hash": "3e157c2f848870ae89e6339339859ee0d485c03d09328a900fc10fd82e1be60c",
+					"size": 346780,
+					"filename": "outer%20space.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/fa93a1e0-fec5-4351-adc2-5692e5b2bf32.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@nasa",
+						"string": "NASA"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/photo-of-outer-space-Q1p7bh3SHj8",
+						"string": "Unsplash"
+					}
+				},
+				"id": "ef098f84-05b0-4cb7-afee-fccd15e6c50c",
+				"last_modified": 1744046191274,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/fa93a1e0-fec5-4351-adc2-5692e5b2bf32.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "abstract-orange",
+				"schema": 1718906302556,
+				"category": "abstracts",
+				"fluent_id": "newtab-wallpaper-abstract-orange",
+				"attachment": {
+					"hash": "82b7a7378c27e82936e09fd747cb65ed28d9909b0469537c405c24961135c3d1",
+					"size": 39943,
+					"filename": "abstract-orange.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/32531fc6-1ea3-46de-a93c-f8a0c2f01916.avif",
+					"mimetype": "image/avif"
+				},
+				"id": "f7f89c99-c258-48b8-ad99-1b45465a0034",
+				"last_modified": 1718906680004,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/32531fc6-1ea3-46de-a93c-f8a0c2f01916.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "dark",
+				"title": "dark-landscape",
+				"schema": 1767652229110,
+				"category": "photographs",
+				"fluent_id": "newtab-wallpaper-dark-aurora",
+				"attachment": {
+					"hash": "dba39dab685c2bc6978354537c1bc8218a0abc455d0dd49c134c031264cfcd47",
+					"size": 437288,
+					"filename": "dark-aurora.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/10e23599-85bc-4660-ae06-7a67befbbcf9.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@lightscape",
+						"string": "Lightscape"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/northern-lights-over-snow-capped-mountian-LtnPejWDSAY",
+						"string": "Unsplash"
+					}
+				},
+				"background_position": "center right",
+				"id": "f81d9d10-7f90-4d1d-ae2e-8d49e1cf993a",
+				"last_modified": 1767716652301,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/10e23599-85bc-4660-ae06-7a67befbbcf9.avif",
+				"order": 0,
+				"thumbnail": null
+			},
+			{
+				"theme": "light",
+				"title": "river",
+				"schema": 1744045761310,
+				"category": "celestial",
+				"fluent_id": "newtab-wallpaper-celestial-river",
+				"attachment": {
+					"hash": "03a1416050bcf9533b3d2094fbe3f433029eafefa178ae0520a4d7e444168209",
+					"size": 374822,
+					"filename": "satellite%20image%20of%20river.avif",
+					"location": "main-workspace/newtab-wallpapers-v2/671df231-8415-4066-8144-0ddb31394a19.avif",
+					"mimetype": "image/avif"
+				},
+				"attribution": {
+					"name": {
+						"url": "https://unsplash.com/@nasa",
+						"string": "NASA"
+					},
+					"webpage": {
+						"url": "https://unsplash.com/photos/satellite-image-of-river-whDrFMucHkc",
+						"string": "Unsplash"
+					}
+				},
+				"id": "fadd6058-24cf-4e41-b9b4-7608498f285c",
+				"last_modified": 1744046191288,
+				"wallpaperUrl": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/671df231-8415-4066-8144-0ddb31394a19.avif",
+				"background_position": "center",
+				"order": 0,
+				"thumbnail": null
+			}
+		],
+		"highlightSeenCounter": {
+			"value": 0
+		},
+		"categories": [
+			"custom-wallpaper",
+			"firefox",
+			"abstracts",
+			"celestial",
+			"photographs",
+			"solid-colors"
+		],
+		"uploadedWallpaper": null
+	},
+	"SectionsLayout": {
+		"configs": {}
+	},
+	"Weather": {
+		"initialized": true,
+		"lastUpdated": null,
+		"query": "",
+		"suggestions": [],
+		"hourlyForecasts": [],
+		"locationData": {},
+		"searchActive": false,
+		"locationSearchString": "",
+		"suggestedLocations": []
+	},
+	"ExternalComponents": {
+		"components": [
+			{
+				"type": "SEARCH",
+				"l10nURLs": [],
+				"componentURL": "chrome://browser/content/contentSearchHandoffUI.mjs",
+				"tagName": "content-search-handoff-ui",
+				"cssVariables": {
+					"--caret-blink-count": 5,
+					"--caret-blink-time": "2400ms"
+				},
+				"attributes": {
+					"nonhandoff": false
+				}
+			},
+			{
+				"type": "ASROUTER_MULTISTAGE_MESSAGE",
+				"mountStrategy": "react-bundle",
+				"bundleURL": "chrome://newtab/content/data/content/external-components/asrouter-newtab-multistage/asrouter-newtab-multistage.bundle.js",
+				"stylesURLs": [
+					"chrome://global/skin/in-content/common.css",
+					"chrome://newtab/content/data/content/external-components/asrouter-newtab-multistage/asrouter-newtab-multistage.css"
+				],
+				"mountFunction": "mountMultistageMessage",
+				"l10nURLs": [
+					"browser/newtab/onboarding.ftl",
+					"browser/featureCallout.ftl",
+					"browser/backupSettings.ftl"
+				],
+				"moduleURLs": [
+					"chrome://global/content/elements/moz-button.mjs",
+					"chrome://browser/content/backup/turn-on-scheduled-backups.mjs"
+				]
+			},
+			{
+				"type": "ASROUTER_NEWTAB_MESSAGE",
+				"l10nURLs": [],
+				"componentURL": "chrome://newtab/content/data/content/external-components/asrouter-newtab-message/asrouter-newtab-message.mjs",
+				"tagName": "asrouter-newtab-message",
+				"cssVariables": {},
+				"attributes": {},
+				"actors": {
+					"ASRouterNewTabMessage": {
+						"parent": {
+							"esModuleURI": "chrome://newtab/content/data/content/external-components/asrouter-newtab-message/ASRouterNewTabMessageParent.sys.mjs"
+						},
+						"child": {
+							"esModuleURI": "chrome://newtab/content/data/content/external-components/asrouter-newtab-message/ASRouterNewTabMessageChild.sys.mjs",
+							"events": {
+								"ASRouterNewTabMessage:SpecialMessageAction": {
+									"wantUntrusted": true
+								}
+							}
+						},
+						"matches": [
+							"about:home",
+							"about:newtab"
+						],
+						"remoteTypes": [
+							"privilegedabout"
+						]
+					}
+				}
+			}
+		]
+	},
+	"SportsWidget": {
+		"data": null,
+		"initialized": false,
+		"widgetState": "sports-intro",
+		"selectedTeams": [],
+		"matchesTab": "upcoming",
+		"followedOnly": {
+			"results": true,
+			"upcoming": true
+		},
+		"watchLive": {
+			"loaded": false,
+			"data": null
+		},
+		"lastLiveUpdated": null,
+		"liveIndex": 0
+	}
+};
+
+�$�ʪ	           j)�I�������       :about:home alt-data 1;59660,script version 20260517181050  ��

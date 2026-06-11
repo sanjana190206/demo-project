@@ -1,0 +1,65 @@
+{
+  "Version": "22.04",
+  "OEM": {
+    "Vendor": "HP",
+    "Product": "HP 280 G3 SFF Business PC",
+    "Family": "103C_53307F HP 280"
+  },
+  "BIOS": {
+    "Vendor": "AMI",
+    "Version": "F.48"
+  },
+  "Arch": "amd64",
+  "HwCap": "x86-64-v3",
+  "GPU": [
+    {
+      "Vendor": "8086",
+      "Model": "3e98"
+    }
+  ],
+  "RAM": 8,
+  "Disks": [
+    1000.2
+  ],
+  "Partitions": [
+    502.8,
+    0.1
+  ],
+  "Screens": [
+    {
+      "Size": "410mmx230mm",
+      "Resolution": "1360x768",
+      "Frequency": "59.62"
+    }
+  ],
+  "Autologin": false,
+  "LivePatch": false,
+  "Session": {
+    "DE": "ubuntu:GNOME",
+    "Name": "ubuntu",
+    "Type": "wayland"
+  },
+  "Language": "en_IN",
+  "Timezone": "Asia/Kolkata",
+  "Install": {
+    "Media": "Ubuntu 22.04.1 LTS \"Jammy Jellyfish\" - Release amd64 (20220809.1)\n",
+    "Type": "GTK",
+    "OEM": false,
+    "PartitionMethod": "resize_use_free",
+    "DownloadUpdates": false,
+    "Language": "en",
+    "Minimal": false,
+    "RestrictedAddons": false,
+    "Stages": {
+      "0": "language",
+      "5": "console_setup",
+      "250": "prepare",
+      "285": "partman",
+      "296": "start_install",
+      "303": "timezone",
+      "306": "usersetup",
+      "325": "user_done",
+      "1442": "done"
+    }
+  }
+}

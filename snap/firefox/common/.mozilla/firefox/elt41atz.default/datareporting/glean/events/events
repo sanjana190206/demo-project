@@ -1,0 +1,17 @@
+{"timestamp":9815316,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1781072825209","can_load":"true","loadfail_reason":"N/A","path_key":"clean"}}
+{"timestamp":9815316,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1781072825209","path_key":"clean","can_load":"true","loadfail_reason":"N/A"}}
+{"timestamp":9815316,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"glean_timestamp":"1781072825209","shutdown_ok":"false","shutdown_reason":"N/A"}}
+{"timestamp":9815559,"category":"webcompatreporting","name":"reason_dropdown","extra":{"glean_timestamp":"1781072825452","setting":"required"}}
+{"timestamp":9815795,"category":"doh","name":"state_rollback","extra":{"glean_timestamp":"1781072825688","value":"null"}}
+{"timestamp":9815806,"category":"containers","name":"container_profile_loaded","extra":{"glean_timestamp":"1781072825699","containers":"4"}}
+{"timestamp":9815845,"category":"jsonfile","name":"load_logins","extra":{"value":"error_notfounderror","glean_timestamp":"1781072825738"}}
+{"timestamp":9815870,"category":"upgrade_dialog","name":"trigger_reason","extra":{"glean_timestamp":"1781072825763","value":"not-major"}}
+{"timestamp":9817011,"category":"nimbus_events","name":"startup_database_consistency","extra":{"glean_timestamp":"1781072826903","primary":"database","store_active_count":"27","trigger":"startup","total_db_count":"27","db_active_count":"27","total_store_count":"27"}}
+{"timestamp":9817094,"category":"jsonfile","name":"load_autofillprofiles","extra":{"value":"error_notfounderror","glean_timestamp":"1781072826987"}}
+{"timestamp":9817376,"category":"normandy","name":"enroll_nimbus_experiment","extra":{"value":"hnt-wattle-wcw-cm-non-eu-rollout-june-8-v2","branch":"wcw-medium","experimentType":"rollout","glean_timestamp":"1781072827269"}}
+{"timestamp":9817376,"category":"nimbus_events","name":"enrollment","extra":{"experiment":"hnt-wattle-wcw-cm-non-eu-rollout-june-8-v2","glean_timestamp":"1781072827269","experiment_type":"rollout","branch":"wcw-medium"}}
+{"timestamp":9817383,"category":"normandy","name":"enroll_nimbus_experiment","extra":{"experimentType":"rollout","glean_timestamp":"1781072827276","branch":"control","value":"new-tab-logo-variation-for-sports-widget-1"}}
+{"timestamp":9817383,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"rollout","glean_timestamp":"1781072827276","experiment":"new-tab-logo-variation-for-sports-widget-1","branch":"control"}}
+{"timestamp":9817389,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1781072827282"}}
+{"timestamp":9818147,"category":"nimbus_events","name":"database_write","extra":{"success":"true","glean_timestamp":"1781072828040"}}
+{"timestamp":9818415,"category":"doh","name":"state_shutdown","extra":{"value":"null","glean_timestamp":"1781072828308"}}

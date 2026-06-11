@@ -1,0 +1,7 @@
+public class pom
+{
+public static void main(string[] args)
+{
+system.out.println("hello")
+}
+}

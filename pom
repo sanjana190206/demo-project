@@ -1,0 +1,6 @@
+public class pom
+{
+public static void main(string[] aargs)
+{
+System.Out.Println("hello maven")
+}}
